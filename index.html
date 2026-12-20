@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="night">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bilal Yuldashov — portfolio</title>
+<title>Bilal Yuldashov — AI/ML engineering, Astana</title>
 <meta name="description" content="Bilal Yuldashov, AI/ML Engineering student at Qairu University in Astana. Projects, hackathon wins, certificates and contacts.">
-<meta name="theme-color" content="#0c132c">
+<meta name="theme-color" content="#0F1A2B">
 <meta name="color-scheme" content="dark light">
-<meta property="og:title" content="Bilal Yuldashov — portfolio">
+<meta property="og:title" content="Bilal Yuldashov — AI/ML engineering, Astana">
 <meta property="og:description" content="AI/ML Engineering student in Astana. Projects, hackathon wins and contacts.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://haclker7-gif.github.io/">
@@ -15,699 +15,446 @@
 <meta property="og:image" content="https://haclker7-gif.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Bilal Yuldashov, AI/ML Engineering student in Astana: projects, wins and certificates">
+<meta property="og:image:alt" content="Bilal Yuldashov, AI/ML Engineering student in Astana">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://haclker7-gif.github.io/og.jpg">
 <link rel="canonical" href="https://haclker7-gif.github.io/">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c132c'/%3E%3Ctext x='14' y='45' font-family='Arial Black,Arial' font-weight='900' font-size='38' fill='%23f5ece2'%3Eb%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23ffb38c'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1A2B'/%3E%3Cpath d='M14 46 L26 30 L38 36 L50 18' fill='none' stroke='%23A99BFF' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='14' cy='46' r='5' fill='%23A99BFF'/%3E%3Ccircle cx='50' cy='18' r='5' fill='none' stroke='%23E7ECF6' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function(){try{var d=document.documentElement,s=function(k){try{var v=localStorage.getItem(k);return v===null?null:JSON.parse(v)}catch(e){return null}};
+var t=s('bilal-theme2')||'dark';d.setAttribute('data-theme',t);
+var m=location.search.match(/[?&]lang=(en|ru)/),l=m?m[1]:s('bilal-lang');
+if(l!=='en'&&l!=='ru')l=/^(ru|kk|uz|ky|be|uk)/i.test(navigator.language||'')?'ru':'en';
+d.lang=l;if(l==='ru')d.classList.add('lang-ru')}catch(e){}})();
+</script>
 <style>
 :root{
-  --bg:#0c132c;--panel:#151f44;--panel2:#1c2852;
-  --line:rgba(206,216,255,.13);
-  --ink:#f5ece2;--ink2:#b9c1df;--ink3:#8990b8;
-  --peach:#ffb38c;--peach2:#ff9f74;--rose:#f39cb4;--sky:#9dbcff;--lilac:#c6b7ff;
-  --paper:#f6ede3;--page:#f8f0e6;--slipc:#f3f0ea;
-  --pink:#1c2347;--pmuted:#555c84;--paccent:#b54d33;
-  --btn-ink:#18203f;
-  --glow:rgba(255,168,124,.20);
-  --shadow:0 22px 44px -20px rgba(0,0,0,.7),0 2px 6px rgba(0,0,0,.35);
-  --f-display:"Unbounded",system-ui,sans-serif;
-  --f-body:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-hand:"Caveat","Segoe Print","Bradley Hand",cursive;
-  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bg:#0F1A2B;--bg-a:rgba(15,26,43,.82);--bg2:#142239;--bg3:#1B2B47;
+  --line:rgba(196,210,236,.12);--line2:rgba(196,210,236,.24);
+  --text:#E7ECF6;--muted:#97A3BA;--acc:#A99BFF;--acc-soft:rgba(169,155,255,.14);--on-acc:#15123A;
+  --map-line:rgba(170,188,224,.15);--map-node:rgba(169,155,255,.5);
+  --f:'Geologica',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --wrap:1160px;--r:12px;
 }
-html[data-theme="dawn"]{
-  --bg:#f7e4d8;--panel:#fff6ef;--panel2:#ffece1;
-  --line:rgba(28,35,71,.13);
-  --ink:#1c2347;--ink2:#4a5280;--ink3:#6c739d;
-  --peach:#e9875e;--peach2:#dc7448;--rose:#d4688b;--sky:#4f74d6;--lilac:#7461d2;
-  --glow:rgba(255,196,160,.55);
-  --shadow:0 22px 44px -22px rgba(70,40,60,.38),0 2px 6px rgba(70,40,60,.12);
+html[data-theme="light"]{
+  --bg:#FFFFFF;--bg-a:rgba(255,255,255,.86);--bg2:#F3F5F9;--bg3:#E8ECF4;
+  --line:rgba(17,26,43,.11);--line2:rgba(17,26,43,.22);
+  --text:#111A2B;--muted:#556074;--acc:#5A44D6;--acc-soft:rgba(90,68,214,.09);--on-acc:#FFFFFF;
+  --map-line:rgba(17,26,43,.11);--map-node:rgba(90,68,214,.42);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
-body{margin:0;font-family:var(--f-body);font-size:17px;line-height:1.6;color:var(--ink);background-color:var(--bg);
-  background-image:radial-gradient(1100px 640px at 12% -4%,rgba(255,170,130,.11),transparent 62%),radial-gradient(900px 700px at 104% 18%,rgba(157,188,255,.08),transparent 60%),linear-gradient(180deg,#0c132c 0%,#0f1736 55%,#0b1129 100%);overflow-x:hidden}
-html[data-theme="dawn"] body{background-image:radial-gradient(1000px 600px at 12% -4%,rgba(255,190,150,.55),transparent 62%),radial-gradient(900px 700px at 104% 18%,rgba(214,170,220,.35),transparent 60%),linear-gradient(180deg,#f9e6da 0%,#f5dcd6 50%,#efe1ec 100%)}
-body::after{content:"";position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:200;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-body.lang-en [data-lang="ru"],body.lang-ru [data-lang="en"]{display:none!important}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spread{transition:none}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:background-color .25s,color .25s}
+html.lang-ru [data-lang="en"],html:not(.lang-ru) [data-lang="ru"]{display:none!important}
 img{max-width:100%;display:block}
 a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1180px,100% - 40px);margin-left:auto;margin-right:auto}
-.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--peach);color:var(--btn-ink);padding:10px 14px;border-radius:10px;font-weight:600}
-.skip:focus{top:12px}
-.hand{font-family:var(--f-hand)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 48px);margin:0 auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--acc);color:var(--on-acc);padding:10px 16px;border-radius:8px;text-decoration:none}
+.skip:focus{left:12px}
+.num{font-family:var(--mono);font-feature-settings:"tnum" 1;letter-spacing:-.01em}
 
 /* header */
-.top{position:-webkit-sticky;position:sticky;top:0;z-index:60;background:rgba(12,19,44,.74);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-html[data-theme="dawn"] .top{background:rgba(250,232,221,.8)}
-.top-in{display:flex;align-items:center;gap:18px;height:64px}
-.logo{text-decoration:none;display:flex;align-items:baseline;gap:12px;white-space:nowrap}
-.logo b{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:-.02em}
-.logo b i{font-style:normal;color:var(--peach)}
-.logo span{font-family:var(--f-hand);font-size:21px;color:var(--ink3)}
-.nav{display:flex;gap:2px;margin-left:auto}
-.nav a{text-decoration:none;padding:8px 13px;border-radius:999px;font-weight:500;font-size:15.5px;color:var(--ink2)}
-.nav a:hover{color:var(--ink);background:var(--line)}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px}
-.lang button{font:600 13px/1 var(--f-body);color:var(--ink2);background:none;border:0;padding:7px 10px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 15.5px/1.1 var(--f-body);padding:13px 20px;border-radius:999px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease,background-color .15s ease,border-color .15s ease}
+.top{position:sticky;top:0;z-index:50;background:var(--bg-a);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.brand{font-weight:600;font-size:16px;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;color:var(--muted);font-size:15px;transition:color .15s}
+.nav a:hover{color:var(--text)}
+.tools{display:flex;align-items:center;gap:10px}
+.seg{display:flex;border:1px solid var(--line2);border-radius:9px;padding:2px}
+.seg button{border:0;background:none;padding:5px 9px;border-radius:7px;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;min-width:36px}
+.seg button[aria-pressed="true"]{background:var(--bg3);color:var(--text)}
+.icon-btn{width:36px;height:36px;border:1px solid var(--line2);border-radius:9px;background:none;display:grid;place-items:center;cursor:pointer;color:var(--text)}
+.icon-btn svg{width:18px;height:18px}
+html[data-theme="dark"] .i-moon,html[data-theme="light"] .i-sun{display:none}
+@media (max-width:760px){.nav{display:none}.tools{margin-left:auto}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:10px;font-weight:500;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s,transform .15s;white-space:nowrap}
 .btn svg{width:18px;height:18px;flex:none}
-.btn-peach{background:var(--peach);color:var(--btn-ink)}
-.btn-peach:hover{background:var(--peach2);transform:translateY(-1px)}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
-.btn-ghost:hover{border-color:var(--peach)}
-.top .btn{padding:10px 16px;font-size:14.5px}
-@media (max-width:900px){.nav{display:none}.lang{margin-left:auto}}
-@media (max-width:520px){.logo span{display:none}.top .btn span.l2{display:none}.top-in{gap:10px}}
-
-/* desk tools */
-.tools{position:fixed;left:14px;bottom:14px;z-index:70;display:flex;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
-.tools button{display:flex;align-items:center;gap:7px;background:none;border:0;border-right:1px solid var(--line);color:var(--ink);padding:10px 12px;font:600 13px/1 var(--f-body);cursor:pointer}
-.tools button:last-child{border-right:0}
-.tools button:hover{background:var(--line)}
-.tools svg{width:18px;height:18px}
-@media (max-width:760px){.tools .lbl{display:none}.tools button{padding:10px 14px}.tools{position:relative;left:auto;bottom:auto;margin:12px auto 0;width:-webkit-max-content;width:max-content;box-shadow:none}}
-.toast{position:fixed;left:50%;bottom:24px;z-index:150;transform:translate(-50%,16px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font:600 14px var(--f-body);transition:opacity .25s,transform .25s;pointer-events:none;max-width:calc(100% - 40px);text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-
+.btn-acc{background:var(--acc);color:var(--on-acc)}
+.btn-acc:hover{filter:brightness(1.06)}
+.btn-line{border-color:var(--line2);background:transparent;color:var(--text)}
+.btn-line:hover{border-color:var(--acc)}
+.btn-sm{height:38px;padding:0 14px;font-size:15px;border-radius:9px}
 
 /* hero */
-.hero{position:relative;overflow:hidden;padding:34px 0 36px;--lx:900px;--ly:120px}
-.hero::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;background:radial-gradient(560px 460px at var(--lx) var(--ly),var(--glow),transparent 70%);transition:opacity .5s}
-.hero.lamp-off::before{opacity:0}
-.hero.lamp-off .bulb{fill:#58607f}
-.hero.lamp-off .bulb-glow{opacity:0}
-.stage{position:relative;min-height:640px}
-.drag{transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--r,0deg));-webkit-user-select:none;user-select:none}
-.can-drag .drag,.drag-any{cursor:grab;touch-action:none}
-.dragging{cursor:grabbing!important;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--r,0deg)) scale(1.035);transition:none}
-.polaroid{position:absolute;left:6px;top:46px;width:300px;margin:0;background:var(--paper);padding:14px 14px 56px;border-radius:3px;box-shadow:var(--shadow);z-index:4}
-.polaroid img{width:100%;height:auto;border-radius:1px;pointer-events:none}
-.polaroid figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 27px/1 var(--f-hand);color:var(--pink)}
-.tape{position:absolute;top:-13px;left:50%;width:112px;height:30px;margin-left:-56px;transform:rotate(-3deg);background:rgba(255,196,170,.62);clip-path:polygon(3% 0,97% 6%,100% 48%,97% 100%,2% 94%,0 50%);z-index:2}
-.tape.blue{background:rgba(170,196,255,.6)}
-.hero-copy{position:absolute;left:372px;top:96px;width:488px;z-index:3}
-.hello{font:700 36px/1 var(--f-hand);color:var(--peach);margin:0 0 6px;display:inline-block;transform:rotate(-4deg)}
-.hero-title{font:800 clamp(58px,8.2vw,104px)/.94 var(--f-display);letter-spacing:-.04em;margin:0 0 24px}
-.lead{font-size:19px;line-height:1.55;color:var(--ink2);margin:0 0 28px;max-width:30em}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.lamp{position:absolute;left:876px;top:-56px;width:96px;z-index:5;background:none;border:0;padding:0;cursor:pointer}
-.lamp svg{width:96px;height:auto;display:block;overflow:visible}
-.bits{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none}
-.bits>*{pointer-events:auto;position:absolute}
-.sticky{right:4px;top:38px;width:214px;padding:20px 20px 22px;background:#ffc9ad;color:var(--pink);box-shadow:var(--shadow);font-family:var(--f-hand);z-index:6;--r:5deg}
-.sticky p{margin:0 0 6px;font-weight:700;font-size:27px;line-height:1}
-.sticky ul{list-style:none;margin:0;padding:0;font-size:22px;line-height:1.25}
-.sticky li{padding-left:24px;position:relative}
-.sticky li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:13px;border:2px solid var(--pink);border-radius:3px}
-.sticky li.done::after{content:"";position:absolute;left:5px;top:3px;width:7px;height:13px;border:solid #b54d33;border-width:0 3px 3px 0;transform:rotate(40deg)}
-.slip{right:44px;top:326px;width:262px;background:var(--slipc);color:var(--pink);padding:18px 18px 16px;font:400 13.5px/1.5 var(--f-mono);box-shadow:var(--shadow);z-index:5;--r:-3deg}
-.slip::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M0 0h14L7 8z' fill='%23f3f0ea'/%3E%3C/svg%3E") repeat-x}
-.slip .sh{font-weight:600;border-bottom:1px dashed rgba(28,35,71,.35);padding-bottom:8px;margin:0 0 8px}
-.slip dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0}
-.slip dt{color:var(--pmuted)}
-.slip dd{margin:0;text-align:right;font-weight:600}
-.slip .sf{margin:10px 0 0;border-top:1px dashed rgba(28,35,71,.35);padding-top:8px}
-.medal{left:252px;top:8px;width:112px;height:150px;z-index:7;--r:12deg}
-.medal .rib{position:absolute;top:84px;width:30px;height:62px;background:#f39cb4;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
-.medal .rib.a{left:26px;transform:rotate(14deg)}
-.medal .rib.b{right:26px;transform:rotate(-14deg);background:#9dbcff}
-.medal .disc{position:absolute;left:0;top:0;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#ffe1cf,#ffb38c 55%,#f08a5e);box-shadow:0 10px 20px -8px rgba(0,0,0,.6),inset 0 0 0 6px rgba(255,255,255,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3a1d14;text-align:center}
-.medal b{font:800 30px/1 var(--f-display);letter-spacing:-.03em}
-.medal small{font:600 11px/1.15 var(--f-body);margin-top:4px}
-.round{left:206px;top:462px;width:132px;height:132px;z-index:6;--r:-8deg}
-.round svg{width:132px;height:132px;display:block;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
-.round text{font:700 12.6px var(--f-body);letter-spacing:.07em;fill:#121a3a}
-@media (max-width:1219px){
-  .hero{padding-top:28px}
-  .stage{min-height:0;display:grid;grid-template-columns:250px 1fr;gap:34px 40px;align-items:center}
-  .polaroid,.hero-copy{position:relative;left:auto;top:auto;width:auto}
-  .polaroid{grid-column:1;margin-top:14px}
-  .hero-copy{grid-column:2}
-  .lamp{display:none}
-  .bits{position:relative;grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px 34px;padding-top:10px}
-  .bits>*{position:relative;left:auto!important;right:auto!important;top:auto!important}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#map{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.35) 38%,#000 62%);mask-image:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.35) 38%,#000 62%)}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:64px;align-items:center;padding:112px 0 120px}
+.hero h1{font-size:clamp(44px,6.6vw,88px);line-height:1;font-weight:600;letter-spacing:-.035em}
+.role{margin-top:22px;font-size:clamp(19px,2vw,23px);color:var(--text);font-weight:400}
+.lead{margin-top:14px;max-width:34em;color:var(--muted);font-size:18px}
+.facts{display:flex;gap:40px;margin-top:40px;flex-wrap:wrap}
+.facts div{min-width:120px}
+.facts dt{font-family:var(--mono);font-size:30px;line-height:1.1;color:var(--acc);font-weight:500}
+.facts dd{margin:6px 0 0;font-size:14.5px;color:var(--muted);line-height:1.4;max-width:13em}
+.cta{display:flex;gap:12px;margin-top:44px;flex-wrap:wrap}
+.hero-photo{justify-self:end;width:100%;max-width:360px}
+.hero-photo .ph{aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{margin-top:12px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:12px}
+.map-note{position:absolute;right:max(24px,calc((100% - var(--wrap))/2));bottom:18px;font:400 12.5px/1.4 var(--mono);color:var(--muted);opacity:.85}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:40px;padding:56px 0 72px}
+  .hero-photo{justify-self:start;max-width:190px;order:-1}
+  #map{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 330px,rgba(0,0,0,.1) 460px,rgba(0,0,0,.06) 100%);mask-image:linear-gradient(180deg,#000 0,#000 330px,rgba(0,0,0,.1) 460px,rgba(0,0,0,.06) 100%)}
+  .map-note{display:none}
+  .facts{gap:28px}
 }
-@media (max-width:700px){
-  .stage{grid-template-columns:1fr;gap:26px}
-  .polaroid{grid-column:1;width:230px;margin:16px auto 0}
-  .hero-copy{grid-column:1}
-  .hero-title{font-size:clamp(50px,15vw,70px)}
-  .lead{font-size:17.5px}
-  .sticky{width:190px}
-  .slip{width:240px}
-}
-
-/* ticker */
-.tickwrap{overflow:hidden;padding:18px 0}
-.ticker{background:var(--peach);color:var(--btn-ink);transform:rotate(-1.4deg);margin:0 -30px;overflow:hidden;white-space:nowrap;box-shadow:0 12px 30px -16px rgba(0,0,0,.6)}
-.ticker-track{display:inline-flex;align-items:center;padding:15px 0;animation:tick 46s linear infinite;font:700 17px/1 var(--f-display)}
-.ticker-track span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
-.ticker-track span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--btn-ink);opacity:.75}
-@keyframes tick{to{transform:translateX(-50%)}}
 
 /* sections */
-.section{padding:110px 0 30px}
-.sec-head{display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px 22px;margin-bottom:52px}
-.sec-title{font:800 clamp(38px,5.4vw,68px)/1 var(--f-display);letter-spacing:-.035em;margin:0}
-.scribble{font:700 30px/1 var(--f-hand);color:var(--peach);margin:0 0 16px;transform:rotate(-4deg)}
-.sec-head .scribble{margin-bottom:6px}
-.sec-head .scribble.pre{flex-basis:100%;margin:0 0 12px;transform:rotate(-2deg)}
+.sec{padding:112px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head h2,.h2{font-size:clamp(32px,4vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.025em}
+.sec-head p{color:var(--muted);max-width:30em;margin-top:14px}
+@media (max-width:760px){.sec{padding:76px 0}.sec-head{margin-bottom:40px}}
 
 /* projects */
-.proj{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;margin-bottom:96px}
-.proj.flip .shot{order:2}
-.shot{position:relative;transform:rotate(-1.2deg)}
-.proj.flip .shot{transform:rotate(1.2deg)}
-.screen{background:#0a1028;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:#e9e4f2}
-.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#121a3a;border-bottom:1px solid rgba(255,255,255,.07);font:500 12px/1 var(--f-mono);color:#8c94bd}
-.bar i{width:9px;height:9px;border-radius:50%;background:#2c375f}
-.bar span{margin-left:8px}
-.kind{font:700 25px/1.1 var(--f-hand);color:var(--peach);margin:0}
-.proj h3{font:700 clamp(30px,3.4vw,44px)/1.05 var(--f-display);letter-spacing:-.025em;margin:6px 0 14px}
-.desc{color:var(--ink2);margin:0 0 18px;max-width:34em}
-.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
-.tags li{font:600 13px/1 var(--f-body);padding:7px 11px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
-.how{border-top:1px dashed var(--line);padding-top:14px}
-.how summary{cursor:pointer;font-weight:700;list-style:none;display:inline-flex;align-items:center;gap:10px}
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start;padding:56px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.kind{font-size:14.5px;color:var(--muted)}
+.proj h3{font-size:30px;line-height:1.15;font-weight:500;letter-spacing:-.02em;margin-top:8px}
+.desc{margin-top:16px;color:var(--text)}
+.metrics{display:flex;gap:32px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.metrics b{display:block;font:500 22px/1.15 var(--mono);color:var(--acc)}
+.metrics span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px;max-width:11em;line-height:1.35}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags li{font-size:13.5px;color:var(--muted);border:1px solid var(--line2);border-radius:7px;padding:3px 9px;line-height:1.5}
+.how{margin-top:22px;border-top:1px solid var(--line)}
+.how summary{cursor:pointer;padding:14px 0 4px;font-weight:500;font-size:15.5px;list-style:none;display:flex;align-items:center;gap:10px}
 .how summary::-webkit-details-marker{display:none}
-.how summary::before{content:"";border-left:8px solid var(--peach);border-top:5px solid transparent;border-bottom:5px solid transparent;transition:transform .2s}
-.how[open] summary::before{transform:rotate(90deg)}
-.how dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:16px 0 0}
-.how dt{font:700 23px/1.1 var(--f-hand);color:var(--peach)}
-.how dd{margin:0;color:var(--ink2);font-size:16px}
-.shotlink{display:block;text-decoration:none;transition:transform .2s}
-.shotlink:hover{transform:translateY(-3px)}
-.screen img{width:100%;height:auto;display:block}
-.pnote{margin:10px 0 0;font-size:13.5px;color:var(--ink3)}
-.plinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.plinks .btn{padding:10px 15px;font-size:14.5px}
-@media (max-width:860px){.proj{grid-template-columns:1fr;gap:28px;margin-bottom:76px}.proj.flip .shot{order:0}}
+.how summary::before{content:"";width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.how[open] summary::before{transform:rotate(45deg)}
+.how dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin-top:12px;font-size:15.5px}
+.how dt{color:var(--muted)}
+.plinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.pnote{margin-top:10px;font-size:14px;color:var(--muted)}
+.media{border:1px solid var(--line2);border-radius:var(--r);background:var(--bg2);overflow:hidden;display:block;text-decoration:none;color:inherit}
+.media .bar{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);font:400 12.5px/1.4 var(--mono);color:var(--muted)}
+.media img{width:100%;height:auto}
+a.media:hover{border-color:var(--acc)}
+@media (max-width:900px){.proj{grid-template-columns:1fr;gap:28px;padding:44px 0}.proj .media{order:-1}.proj h3{font-size:26px}}
 
-/* food mock */
-.food{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px}
-.drop{border:1.5px dashed #3a4675;border-radius:12px;display:flex;align-items:center;justify-content:center;padding:14px;background:#0f1734}
-.drop svg{width:100%;max-width:210px;height:auto}
-.out p{margin:0 0 10px;font:600 12px var(--f-mono);color:#8c94bd}
-.row{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;margin-bottom:10px;font-size:14px}
-.row b{height:12px;border-radius:6px;background:#1d2850;position:relative;overflow:hidden}
-.row b::after{content:"";position:absolute;top:0;left:0;bottom:0;width:var(--w);background:linear-gradient(90deg,#ffb38c,#f39cb4);border-radius:6px}
-.mets{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.mets span{font:600 12.5px/1 var(--f-mono);padding:8px 10px;border-radius:8px;background:#1b2550;color:#ffd7c2}
-@media (max-width:520px){.food{grid-template-columns:1fr}}
+/* asia foods panel */
+.pred{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;padding:24px}
+.drop{aspect-ratio:1;border:1px dashed var(--line2);border-radius:10px;display:grid;place-items:center;position:relative;color:var(--muted);font:400 12.5px/1.4 var(--mono)}
+.drop svg{width:44%;height:auto;opacity:.75}
+.drop span{position:absolute;bottom:10px;left:0;right:0;text-align:center}
+.bars{align-self:center}
+.bars p{font:400 12.5px/1.4 var(--mono);color:var(--muted);margin-bottom:12px}
+.bar-row{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:10px;margin-top:10px;font-size:14.5px}
+.bar-row i{height:8px;border-radius:4px;background:var(--line)}
+.bar-row i b{display:block;height:100%;border-radius:4px;background:var(--muted);width:var(--w)}
+.bar-row.hi i b{background:var(--acc)}
+.bar-row em{font:400 13px/1 var(--mono);font-style:normal;color:var(--muted);text-align:right}
+.bar-row.hi{color:var(--text);font-weight:500}
+.bar-row.hi em{color:var(--acc)}
+@media (max-width:520px){.pred{grid-template-columns:1fr}.drop{max-width:200px;width:100%}}
 
-/* boran + city mock */
-.map svg,.iso svg{display:block;width:100%;height:auto}
-.mapchips{position:absolute;left:14px;bottom:14px;display:flex;gap:8px;flex-wrap:wrap}
-.mapchips span{font:600 12px/1 var(--f-body);padding:7px 10px;border-radius:999px;background:rgba(10,16,40,.85);border:1px solid rgba(255,255,255,.12);color:#e9e4f2;display:inline-flex;gap:7px;align-items:center}
-.mapchips i{width:9px;height:9px;border-radius:50%}
-.screen-body{position:relative}
-
-/* barbersync mock */
-.sched{padding:16px 18px 20px}
-.sched-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.sched-head b{font:700 17px var(--f-display)}
-.sched-head span{font:600 12px/1 var(--f-body);background:#ffb38c;color:#18203f;padding:8px 12px;border-radius:999px}
-.grid{display:grid;grid-template-columns:46px repeat(3,1fr);grid-template-rows:28px repeat(7,30px);gap:4px 6px;font-size:12px}
-.grid .h{font-weight:700;color:#c8cdea;align-self:end;padding-bottom:4px}
-.grid .t{color:#7d85ae;font:500 11px var(--f-mono);align-self:start}
-.grid .slot{border-top:1px solid rgba(255,255,255,.06)}
-.appt{border-radius:8px;padding:5px 8px;color:#18203f;font-weight:600;line-height:1.2;overflow:hidden}
-.appt small{display:block;font-weight:500;opacity:.75}
+/* barbersync panel */
+.sched{padding:18px 18px 22px;font-size:13.5px}
+.sched-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-weight:500}
+.sched-top b{font-weight:500;font-size:14px}.sched-top .nb{font-style:normal;font-size:13px;color:var(--acc);border:1px solid var(--line2);border-radius:7px;padding:3px 9px;font-weight:400}
+.sgrid{display:grid;grid-template-columns:54px repeat(3,minmax(0,1fr));grid-auto-rows:40px;gap:4px}
+.sgrid .h{font-weight:500;color:var(--muted);align-self:end;padding-bottom:4px;font-size:13px}
+.sgrid .t{font:400 12px/40px var(--mono);color:var(--muted)}
+.sgrid .bk{border-radius:7px;background:var(--acc-soft);border-left:2px solid var(--acc);padding:5px 8px;line-height:1.25;overflow:hidden}
+.sgrid .bk small{display:block;color:var(--muted);font-size:12px}
+.sgrid .bk.alt{background:var(--bg3);border-left-color:var(--muted)}
 
 /* more builds */
-.sub{font:700 26px var(--f-display);letter-spacing:-.02em;margin:0 0 30px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:30px 26px}
-.icard{position:relative;background:var(--paper);color:var(--pink);padding:28px 22px 22px;border-radius:3px;box-shadow:var(--shadow);transform:rotate(var(--r,0deg));background-image:repeating-linear-gradient(180deg,transparent 0 29px,rgba(90,120,200,.14) 29px 30px);background-position:0 18px}
-.icard:nth-child(3n+1){--r:-1.1deg}.icard:nth-child(3n+2){--r:.9deg}.icard:nth-child(3n){--r:-.4deg}
-.pin{position:absolute;top:-8px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 34% 32%,rgba(255,255,255,.75) 0 18%,transparent 20%),var(--pc,#f39cb4);box-shadow:0 4px 5px rgba(0,0,0,.35)}
-.icard .kind{color:var(--paccent);font-size:23px}
-.icard h4{font:700 21px/1.15 var(--f-display);letter-spacing:-.02em;margin:4px 0 8px}
-.icard p{font-size:15.5px;line-height:1.55;color:var(--pmuted);margin:0 0 14px}
-.icard .tags li{background:transparent;border-color:rgba(28,35,71,.22);color:var(--pink)}
-.icard .tags{margin:0}
-.wip{display:inline-block;font:600 12px/1 var(--f-body);padding:5px 9px;border-radius:999px;background:#ffe0d2;color:#8a3a22;margin-left:6px;vertical-align:3px}
+.sub{font-size:24px;font-weight:500;letter-spacing:-.015em;margin:88px 0 24px}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.rows article{padding:26px 28px 28px 0;border-bottom:1px solid var(--line)}
+.rows article:nth-child(even){padding:26px 0 28px 28px;border-left:1px solid var(--line)}
+.rows h4{font-size:19px;font-weight:500;margin-top:4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rows p.d{margin-top:8px;color:var(--muted);font-size:15.5px}
+.rows .tags{margin-top:14px}
+.wip{font-size:12.5px;font-weight:400;color:var(--acc);border:1px solid var(--acc);border-radius:6px;padding:1px 7px}
+@media (max-width:760px){.rows{grid-template-columns:1fr}.rows article,.rows article:nth-child(even){padding:22px 0;border-left:0}}
 
-/* toolbox */
-.toolbox{display:grid;grid-template-columns:1fr 1.45fr;gap:56px;align-items:center}
-.toolbox p{color:var(--ink2)}
-.lid{position:relative;min-height:360px;border-radius:24px;background:linear-gradient(145deg,#212d5a,#141c3d);border:1px solid rgba(255,255,255,.08);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.07);padding:34px 26px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:14px 12px}
-.lid::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid rgba(255,255,255,.07);pointer-events:none}
-.sticker{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:14px;font:700 16px/1 var(--f-display);color:#18203f;border:3px solid #fff;box-shadow:0 8px 14px -6px rgba(0,0,0,.6)}
-.sticker .n{font:700 12.5px/1 var(--f-body);background:rgba(24,32,63,.14);padding:4px 7px;border-radius:999px}
-.sticker.s-round{border-radius:999px}
-.sticker.s-tag{border-radius:6px}
-@media (max-width:900px){.toolbox{grid-template-columns:1fr;gap:30px}.lid{min-height:300px}}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:28px}
+.skills h3{font-size:15px;font-weight:500;color:var(--muted)}
+.skills ul{margin-top:12px}
+.skills li{padding:5px 0;font-size:16px}
+@media (max-width:1000px){.skills{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 
 /* about */
-.about{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
-.facts{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
-.facts li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 18px 13px 46px}
-.facts li::before{content:"";position:absolute;left:17px;top:19px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 34% 32%,rgba(255,255,255,.7) 0 18%,transparent 20%),var(--peach)}
-.hl{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 26px}
-.hl>div{flex:1 1 190px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
-.hl b{display:block;font:800 36px/1 var(--f-display);letter-spacing:-.03em;color:var(--peach)}
-.hl .hl2 b{color:var(--sky)}
-.hl>div>span{display:block;margin-top:8px;color:var(--ink2);font-size:15.5px}
-.about-copy>p{color:var(--ink2);max-width:32em}
-.about-side{display:grid;gap:38px}
-.gradpic{position:relative;margin:0;background:var(--paper);padding:12px 12px 48px;box-shadow:var(--shadow);transform:rotate(-1.8deg)}
-.gradpic img{width:100%;height:auto}
-.gradpic figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 25px/1 var(--f-hand);color:var(--pink)}
-.mcard{background:var(--paper);color:var(--pink);border-radius:4px;padding:28px 28px 24px;box-shadow:var(--shadow);transform:rotate(1.2deg);font:400 13.5px/1.5 var(--f-mono);position:relative}
-.mcard .mh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--pink);padding-bottom:10px}
-.mcard .mh b{font:800 21px var(--f-display);letter-spacing:-.02em}
-.mcard dl{display:grid;grid-template-columns:max-content 1fr;gap:9px 18px;margin:18px 0 20px}
-.mcard dt{color:var(--pmuted)}
-.mcard dd{margin:0;font:500 15px/1.4 var(--f-body)}
-.infer{font:600 14px/1 var(--f-mono);background:var(--pink);color:var(--paper);border:0;padding:12px 16px;border-radius:8px;cursor:pointer}
-.infer:hover{background:#2c3672}
-.mout{min-height:3em;margin:14px 0 0;color:var(--paccent);font-weight:600}
-@media (max-width:900px){.about{grid-template-columns:1fr;gap:40px}}
-@media (max-width:480px){.mcard dl{grid-template-columns:1fr;gap:2px}.mcard dd{margin-bottom:8px}}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;align-items:start}
+.about .txt{font-size:19px;line-height:1.6;max-width:32em}
+.kv{margin-top:40px;border-top:1px solid var(--line)}
+.kv div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+.grad{border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
+.grad img{width:100%;height:auto}
+.grad figcaption{padding:12px 16px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:900px){.about{grid-template-columns:1fr;gap:44px}.kv div{grid-template-columns:120px 1fr}}
 
 /* notebook */
-.book{position:relative;width:min(1000px,100%);margin:0 auto;-webkit-perspective:2400px;perspective:2400px;outline:none}
-.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;height:610px;transition:transform .7s cubic-bezier(.45,.05,.3,1)}
+.book{position:relative;width:min(980px,100%);margin:0 auto;perspective:2400px;outline:none}
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;height:600px;transition:transform .7s cubic-bezier(.45,.05,.3,1)}
 .spread.closed{transform:translateX(-25%)}
-.pslot{position:relative;height:100%}
-.page{position:absolute;top:0;left:0;right:0;bottom:0;background-color:var(--page);color:var(--pink);padding:46px 44px 58px;overflow:hidden;
-  background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(90,120,200,.15) 31px 32px);background-position:0 62px;box-shadow:0 30px 50px -24px rgba(0,0,0,.6)}
-.page.l{border-radius:12px 3px 3px 12px;box-shadow:inset -22px 0 30px -24px rgba(0,0,0,.45),0 30px 50px -24px rgba(0,0,0,.6)}
-.page.r{border-radius:3px 12px 12px 3px;box-shadow:inset 22px 0 30px -24px rgba(0,0,0,.45),0 30px 50px -24px rgba(0,0,0,.6)}
-.page.blank{background:transparent;box-shadow:none}
-.pno{position:absolute;bottom:16px;font:700 19px/1 var(--f-hand);color:#8b90af}
+.slot{position:relative}
+.page{position:absolute;inset:0;background:var(--bg2);border:1px solid var(--line2);padding:44px 42px 56px;overflow:hidden;color:var(--text)}
+.page.l{border-radius:12px 2px 2px 12px;border-right-color:var(--line)}
+.page.r{border-radius:2px 12px 12px 2px;border-left-color:var(--line)}
+.page.blank{background:transparent;border:0}
+.pno{position:absolute;bottom:18px;font:400 12.5px/1 var(--mono);color:var(--muted)}
 .page.l .pno{left:24px}.page.r .pno{right:24px}
-.single .spread{grid-template-columns:1fr;height:600px;max-width:460px;margin:0 auto}
-.single .pslot.lp{display:none}
-.single .page.r{border-radius:4px 12px 12px 4px}
-.flipper{position:absolute;top:0;width:50%;height:100%;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;z-index:8;pointer-events:none}
-.flipper.fr{left:50%;-webkit-transform-origin:left center;transform-origin:left center}
-.flipper.fl{left:0;-webkit-transform-origin:right center;transform-origin:right center}
-.face{position:absolute;top:0;left:0;right:0;bottom:0;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.flipper{position:absolute;top:0;width:50%;height:100%;transform-style:preserve-3d;z-index:8;pointer-events:none}
+.flipper.fr{left:50%;transform-origin:left center}
+.flipper.fl{left:0;transform-origin:right center}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .face.back{transform:rotateY(180deg)}
-.page.cover{background:linear-gradient(155deg,#ffbf9c 0%,#f6a3b8 62%,#c9b6ff 100%);border-radius:4px 14px 14px 4px;color:#18203f;padding:54px 48px}
-.page.cover::after{content:"";position:absolute;top:0;bottom:0;right:44px;width:16px;background:#18203f;opacity:.85}
-.cv-small{font:700 30px/1 var(--f-hand);margin:0 0 14px}
-.cv-title{font:800 44px/1.02 var(--f-display);letter-spacing:-.035em;margin:0 0 22px;max-width:7.5em}
-.cv-sub{font:600 16px/1.45 var(--f-body);margin:0}
-.cv-label{position:absolute;left:44px;bottom:120px;transform:rotate(-6deg);background:#fff;color:#18203f;font:700 26px/1 var(--f-hand);padding:12px 18px;border-radius:6px;box-shadow:0 8px 14px -6px rgba(0,0,0,.4)}
-.cv-open{position:absolute;left:48px;bottom:44px;font:700 24px/1 var(--f-hand)}
-.pg-hand{font:700 26px/1.15 var(--f-hand);color:var(--paccent);margin:0 0 6px}
-.pg-name{font:800 30px/1.05 var(--f-display);letter-spacing:-.03em;margin:0 0 18px}
-.mini{margin:6px auto 16px;width:210px;background:#fff;padding:10px 10px 38px;transform:rotate(-3deg);box-shadow:0 14px 22px -12px rgba(0,0,0,.45);position:relative}
-.mini img{width:100%;height:auto}
-.mini figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:700 21px/1 var(--f-hand)}
-.pg-title{font:800 30px/1.08 var(--f-display);letter-spacing:-.03em;margin:4px 0 10px}
-.pg-place{display:inline-block;font:700 34px/1.05 var(--f-hand);background:linear-gradient(transparent 52%,rgba(255,170,130,.55) 52%);margin:0 0 18px;padding:0 4px}
-.pg-text{font-size:17px;line-height:32px;margin:0}
-.pg-kicker{font:700 24px/1.1 var(--f-hand);color:var(--paccent);margin:0}
-.toc{list-style:none;margin:20px 0 0;padding:0}
-.toc button{width:100%;display:flex;align-items:baseline;gap:10px;background:none;border:0;padding:0;height:42px;cursor:pointer;text-align:left;color:var(--pink);font:600 16px var(--f-body)}
-.toc button i{flex:1;border-bottom:2px dotted rgba(28,35,71,.35);transform:translateY(-4px)}
-.toc button b{font:700 22px var(--f-hand);color:var(--paccent)}
-.toc button:hover span{text-decoration:underline}
-.cert{position:relative;display:block;margin:16px auto 0;padding:10px;background:#fff;border:0;cursor:zoom-in;box-shadow:0 16px 24px -14px rgba(0,0,0,.5);transform:rotate(-1.5deg);max-width:100%}
-.cert img{max-height:380px;width:auto;margin:0 auto}
-.cert .tape{top:-15px}
-.collage{position:relative;height:444px;margin-top:10px}
-.snap{position:absolute;left:0;top:4px;width:180px;margin:0;background:#fff;padding:8px 8px 34px;transform:rotate(-4deg);box-shadow:0 14px 22px -12px rgba(0,0,0,.45);z-index:1}
-.snap img{width:100%;height:auto}
-.snap figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:700 18px/1 var(--f-hand);color:var(--pink)}
-.cert.cert-sm{position:absolute;right:0;top:270px;width:244px;margin:0;padding:8px;transform:rotate(3deg);z-index:2}
-.cert.cert-sm img{max-height:none;width:100%}
-@media (max-width:420px){.collage{height:372px}.snap{width:156px}.cert.cert-sm{width:205px;top:224px}}
-.cert-hint{display:block;margin-top:12px;text-align:center;font:700 20px/1 var(--f-hand);color:var(--paccent)}
-.pg-date{font:700 26px/1 var(--f-hand);color:var(--pmuted);margin:0}
-.doodle{display:flex;justify-content:center;margin:24px 0 8px}
-.doodle svg{width:240px;height:240px;stroke:#2a3270;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.doodle .hl{fill:rgba(255,170,130,.55);stroke:none}
-.book-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:26px;flex-wrap:wrap}
-.book-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:20px;display:grid;place-items:center}
+.page.cover{background:var(--bg3);display:flex;flex-direction:column;justify-content:space-between;border-radius:2px 12px 12px 2px}
+.page.cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--acc)}
+.cv-t{font-size:40px;line-height:1.05;font-weight:500;letter-spacing:-.025em}
+.cv-s{color:var(--muted);margin-top:14px}
+.cv-y{font:400 14px/1.5 var(--mono);color:var(--muted)}
+.cv-n{display:flex;gap:36px}.cv-n dt{font:500 40px/1 var(--mono);color:var(--acc)}.cv-n dd{margin:8px 0 0;font-size:14px;color:var(--muted);max-width:9em;line-height:1.35}
+.pg-k{font-size:14px;color:var(--muted)}
+.pg-t{font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-.02em;margin-top:8px}
+.pg-p{font:500 18px/1.3 var(--mono);color:var(--acc);margin-top:16px}
+.pg-x{margin-top:16px;color:var(--text)}
+.pg-d{font:400 13px/1 var(--mono);color:var(--muted);margin-bottom:18px}
+.toc{margin-top:22px;border-top:1px solid var(--line)}
+.toc button{display:flex;width:100%;justify-content:space-between;gap:12px;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;text-align:left;font-size:15.5px}
+.toc button:hover span{color:var(--acc)}
+.toc b{font:400 13px/1.6 var(--mono);color:var(--muted);white-space:nowrap}
+.cert{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;padding:0;cursor:zoom-in;width:100%}
+.cert img{width:100%;max-height:430px;object-fit:contain;background:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair figure{border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.pair figure img{width:100%;height:330px;object-fit:cover}
+.pair{grid-template-columns:.8fr 1.2fr;align-items:center}.pair .cert{background:transparent;border:0;border-radius:6px}.pair .cert img{height:auto;max-height:330px;background:transparent;border-radius:6px}
+.pair figcaption,.photo-cap{font-size:13px;color:var(--muted);padding:8px 2px 0}
+.photo-pg img{width:100%;height:410px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.big-res{font:500 64px/1 var(--mono);color:var(--acc);margin-top:40px;letter-spacing:-.03em}
+.big-cap{margin-top:16px;color:var(--muted)}
+.book-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px}
+.book-nav button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line2);background:none;cursor:pointer;display:grid;place-items:center}
 .book-nav button:disabled{opacity:.35;cursor:default}
-.book-nav output{min-width:170px;text-align:center;font-weight:600}
-.book-hint{flex-basis:100%;text-align:center;color:var(--ink3);font-size:14.5px;margin:0}
-@media (max-width:820px){.page{padding:40px 30px 54px}.cv-title{font-size:38px}.pg-title{font-size:26px}}
-@media (max-width:420px){.single .spread{height:560px}.page{padding:34px 24px 52px}.cert img{max-height:300px}.cv-title{font-size:32px}}
+.book-nav button svg{width:18px;height:18px}
+.book-nav output{min-width:150px;text-align:center;font:400 13.5px/1 var(--mono);color:var(--muted)}
+.single .spread{grid-template-columns:1fr;height:590px;max-width:460px;margin:0 auto}
+.single .spread.closed{transform:none}
+@media (max-width:420px){.single .spread{height:560px}.page{padding:32px 24px 50px}.cv-t{font-size:32px}.pair figure img{height:260px}.photo-pg img{height:360px}}
 
-.archive{margin-top:44px;text-align:center}
-.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:18px;margin-top:28px;text-align:left}
+.arch{margin-top:40px;text-align:center}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1px;margin-top:28px;text-align:left;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .agrid[hidden]{display:none}
-.thumb{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;cursor:zoom-in;color:var(--ink);text-align:left;display:block;width:100%}
-.thumb:hover{border-color:var(--peach)}
-.thumb img{width:100%;height:124px;object-fit:cover;object-position:top center;border-radius:6px;background:#fff}
-.thumb>b{display:block;font-size:14px;line-height:1.3;margin-top:9px}
-.thumb>span{display:block;font-size:13px;line-height:1.35;color:var(--ink3);margin-top:3px}
-.lb{position:fixed;top:0;left:0;right:0;bottom:0;z-index:180;background:rgba(6,9,22,.9);display:flex;align-items:center;justify-content:center;padding:70px 20px 30px}
-.lb[hidden]{display:none}
-.lb figure{margin:0;max-width:min(1000px,100%);text-align:center}
-.lb img{max-height:74vh;width:auto;margin:0 auto;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
-.lb figcaption{color:#f5ece2;margin-top:14px;font-size:16px}
-.lb figcaption small{display:block;color:#b9c1df;font-size:14px}
-.lb .x,.lb .pv,.lb .nx{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(21,31,68,.9);color:#f5ece2;font-size:22px;cursor:pointer;display:grid;place-items:center}
-.lb .x{top:16px;right:16px}
-.lb .pv{left:14px;top:50%;margin-top:-24px}
-.lb .nx{right:14px;top:50%;margin-top:-24px}
-@media (max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:18px;margin:0}.lb{padding-bottom:84px}}
+.thumb{background:var(--bg);border:0;padding:14px;cursor:zoom-in;text-align:left;display:block;width:100%}
+.thumb:hover b{color:var(--acc)}
+.thumb img{width:100%;height:120px;object-fit:cover;object-position:top center;border-radius:6px;background:#fff}
+.thumb b{display:block;font-size:14px;font-weight:500;line-height:1.3;margin-top:10px}
+.thumb span{display:block;font-size:13px;line-height:1.35;color:var(--muted);margin-top:3px}
 
-/* achievements list */
-.ach-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
-.ach-head .sec-title{margin-top:16px}
-.tally{list-style:none;margin:0;padding:0;display:flex;gap:14px;flex-wrap:wrap}
-.tally li{width:94px;height:94px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#18203f;box-shadow:0 10px 20px -10px rgba(0,0,0,.6),inset 0 0 0 5px rgba(255,255,255,.3)}
-.tally b{font:800 32px/1 var(--f-display);letter-spacing:-.03em}
-.tally span{font:600 11.5px/1.15 var(--f-body);margin-top:4px;max-width:70px}
-.tally .t1{background:radial-gradient(circle at 34% 30%,#ffe1cf,#ffb38c 60%,#f08a5e)}
-.tally .t2{background:radial-gradient(circle at 34% 30%,#ece6ff,#c6b7ff 60%,#9d8ae8)}
-.tally .t3{background:radial-gradient(circle at 34% 30%,#e3ecff,#9dbcff 60%,#6f8fd6)}
-.tally .tf{background:radial-gradient(circle at 34% 30%,#ffe0ea,#f39cb4 60%,#d9738f)}
-.achf{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.achf button{font:600 14.5px/1 var(--f-body);padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink2);cursor:pointer;display:inline-flex;gap:8px;align-items:center}
-.achf button i{font-style:normal;font-size:12.5px;opacity:.7}
-.achf button:hover{color:var(--ink);border-color:var(--ink3)}
-.achf button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.achl{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
-.arow{position:relative;display:grid;grid-template-columns:150px 1fr auto 46px;gap:8px 24px;align-items:center;padding:20px 14px 20px 18px;border-top:1px solid var(--line);transition:background-color .2s}
-.arow::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:var(--peach);transform:scaleY(0);transition:transform .2s}
-.arow:hover{background:var(--panel)}
-.arow:hover::before{transform:scaleY(1)}
+.lb{position:fixed;inset:0;z-index:180;background:rgba(8,12,22,.92);display:flex;align-items:center;justify-content:center;padding:72px 20px 28px}
+.lb[hidden]{display:none}
+.lb figure{max-width:min(1000px,100%);text-align:center}
+.lb img{max-height:74vh;width:auto;margin:0 auto;border-radius:6px}
+.lb figcaption{color:#E7ECF6;margin-top:14px;font-size:16px}
+.lb figcaption small{display:block;color:#97A3BA;font-size:14px}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:46px;height:46px;border-radius:10px;border:1px solid rgba(231,236,246,.22);background:#142239;color:#E7ECF6;cursor:pointer;display:grid;place-items:center}
+.lb button svg{width:18px;height:18px}
+.lb .x{top:16px;right:16px}
+.lb .pv{left:14px;top:50%;margin-top:-23px}
+.lb .nx{right:14px;top:50%;margin-top:-23px}
+@media (max-width:640px){.lb .pv,.lb .nx{top:auto;bottom:16px;margin:0}.lb{padding-bottom:80px}}
+
+/* achievements */
+.tally{display:flex;gap:36px;flex-wrap:wrap}
+.tally b{display:block;font:500 30px/1 var(--mono);color:var(--text)}
+.tally li:first-child b{color:var(--acc)}
+.tally span{display:block;font-size:13.5px;color:var(--muted);margin-top:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{border:1px solid var(--line2);background:none;border-radius:9px;padding:7px 13px;font-size:14.5px;cursor:pointer;color:var(--muted);display:inline-flex;gap:8px;align-items:center}
+.filters button i{font:400 12.5px/1 var(--mono);font-style:normal;opacity:.8}
+.filters button[aria-pressed="true"]{color:var(--text);border-color:var(--acc);background:var(--acc-soft)}
+.alist{border-top:1px solid var(--line)}
+.arow{display:grid;grid-template-columns:120px minmax(0,1fr) 170px 44px;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
 .arow[hidden]{display:none}
-.ay{font:700 15px/1.2 var(--f-display);color:var(--peach);letter-spacing:-.01em}
-.ay.none{color:var(--ink3)}
-.at{font:700 19px/1.25 var(--f-display);letter-spacing:-.02em;margin:0}
-.am{margin:5px 0 0;font-size:15px;color:var(--ink2)}
-.am em{font-style:normal;color:var(--ink3)}
-.rb{font:600 13px/1 var(--f-body);padding:8px 12px;border-radius:999px;white-space:nowrap;justify-self:end}
-.r1{background:#ffb38c;color:#18203f}.r2{background:#c6b7ff;color:#18203f}.r3{background:#9dbcff;color:#18203f}
-.rf{border:1.5px solid var(--rose);color:var(--rose)}
-.rp,.rc{border:1.5px solid var(--line);color:var(--ink2)}
-.acert{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:zoom-in;justify-self:end}
-.acert:hover{border-color:var(--peach);color:var(--peach)}
+.ay{font:400 14px/1.4 var(--mono);color:var(--muted)}
+.at{font-weight:500}
+.am{font-size:14.5px;color:var(--muted);margin-top:2px}
+.rb{font-size:15px;color:var(--muted)}
+.rb.r1{color:var(--acc);font-weight:500}
+.rb.r2,.rb.r3,.rb.rf{color:var(--text)}
+.acert{width:40px;height:40px;border:1px solid var(--line2);border-radius:9px;background:none;cursor:zoom-in;display:grid;place-items:center;color:var(--muted)}
+.acert:hover{color:var(--acc);border-color:var(--acc)}
 .acert svg{width:18px;height:18px}
 @media (max-width:760px){
-  .arow{grid-template-columns:1fr auto;grid-template-areas:"y y" "t t" "b c";padding:18px 6px 18px 14px;gap:6px 12px}
-  .ay{grid-area:y}.arow>div{grid-area:t}.rb{grid-area:b;justify-self:start;margin-top:6px}.acert{grid-area:c}
-  .ay.none{display:none}
-  .tally{gap:10px;flex-wrap:nowrap}
-  .tally li{width:76px;height:76px;flex:none}.tally b{font-size:25px}.tally span{font-size:10px;max-width:62px}
+  .arow{grid-template-columns:minmax(0,1fr) 44px;grid-template-areas:"y c" "t c" "r c";gap:2px 14px}
+  .arow .ay{grid-area:y}.arow .tx{grid-area:t}.arow .rb{grid-area:r;margin-top:4px}.arow .ce{grid-area:c;align-self:center}
 }
-/* process */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;position:relative}
-.steps::before{content:"";position:absolute;left:6%;right:6%;top:42px;border-top:2px dashed rgba(255,179,140,.5)}
-.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 18px 22px}
-.step .no{font:800 14px/1 var(--f-display);color:var(--peach);margin:0 0 12px}
-.step svg{width:34px;height:34px;stroke:var(--ink);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.step h3{font:700 17px/1.2 var(--f-display);margin:12px 0 6px}
-.step p{font-size:15px;line-height:1.5;color:var(--ink2);margin:0}
-@media (max-width:1020px){.steps{grid-template-columns:repeat(3,1fr)}.steps::before{display:none}}
-@media (max-width:620px){.steps{grid-template-columns:1fr 1fr;gap:12px}.step{padding:16px 14px}}
-
-/* notes */
-.notes{display:grid;grid-template-columns:350px 1fr;gap:36px;align-items:start}
-.nform{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.nform label{display:block;font-weight:600;font-size:14.5px;margin:12px 0 6px}
-.field{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font:400 16px var(--f-body)}
-textarea.field{resize:vertical;min-height:80px}
-.field:focus{border-color:var(--peach);outline:none}
-.nrow{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px;flex-wrap:wrap}
-.ncount{font-size:13px;color:var(--ink3)}
-.board{min-height:260px;border-radius:16px;border:1px dashed var(--line);padding:24px;display:flex;flex-wrap:wrap;gap:18px;align-content:flex-start;background-image:radial-gradient(var(--line) 1.2px,transparent 1.3px);background-size:18px 18px}
-.board .empty{color:var(--ink3);margin:auto}
-.note{position:relative;width:172px;min-height:132px;padding:16px 14px 12px;font:700 22px/1.12 var(--f-hand);color:#18203f;box-shadow:0 14px 20px -12px rgba(0,0,0,.55);transform:rotate(var(--r,0deg));word-wrap:break-word}
-.note small{display:block;font:600 12px var(--f-body);margin-top:10px;opacity:.7}
-.note .nx{position:absolute;top:2px;right:6px;border:0;background:none;cursor:pointer;font-size:20px;color:rgba(24,32,63,.6)}
-@media (max-width:860px){.notes{grid-template-columns:1fr}}
 
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1.12fr;gap:54px;align-items:start}
-.contact>div>p{color:var(--ink2);max-width:30em}
-.clinks{display:grid;gap:12px;margin-top:28px}
-.clink{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;transition:transform .15s,border-color .15s}
-.clink:hover{transform:translateX(4px);border-color:var(--peach)}
-.cico{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--peach);color:var(--btn-ink)}
-.cico svg{width:22px;height:22px}
-.clink strong{display:block;line-height:1.2}
-.clink strong+span{display:block;color:var(--ink2);font-size:15px;word-break:break-all}
-.brief{background:var(--paper);color:var(--pink);border-radius:5px;padding:28px;box-shadow:var(--shadow);transform:rotate(-.6deg)}
-.brief h3{font:800 24px/1.15 var(--f-display);letter-spacing:-.02em;margin:0 0 6px}
-.brief>p{margin:0;color:var(--pmuted);font-size:15.5px}
-.brief fieldset{border:0;padding:0;margin:18px 0 0;min-width:0}
-.brief legend,.brief .lg{font:700 23px/1 var(--f-hand);color:var(--paccent);margin:0 0 8px;padding:0;display:block}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:600 14px/1 var(--f-body);padding:10px 14px;border-radius:999px;border:1.5px solid rgba(28,35,71,.28);background:transparent;color:var(--pink);cursor:pointer}
-.chip:hover{border-color:var(--pink)}
-.chip[aria-pressed="true"]{background:var(--pink);color:var(--paper);border-color:var(--pink)}
-.brief .field{background:#fff;color:var(--pink);border-color:rgba(28,35,71,.25)}
-.preview{margin-top:8px;background:#fff;border:1px dashed rgba(28,35,71,.32);border-radius:10px;padding:14px;font-size:15.5px;min-height:74px;white-space:pre-wrap}
-.preview.ph{color:var(--pmuted)}
-.bacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.btn-ink{background:var(--pink);color:var(--paper)}
-.btn-ink:hover{background:#2c3672}
-.btn-line{border-color:rgba(28,35,71,.3);color:var(--pink);background:transparent}
-.btn-line:hover{border-color:var(--pink)}
-.btn[disabled]{opacity:.42;cursor:not-allowed;transform:none}
-.bstatus{min-height:1.5em;margin:10px 0 0;font-size:14.5px;color:var(--paccent);font-weight:600}
-@media (max-width:900px){.contact{grid-template-columns:1fr;gap:40px}}
-@media (max-width:480px){.brief{padding:22px 18px}}
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
+.contact h2{font-size:clamp(36px,5vw,60px);line-height:1.04;font-weight:500;letter-spacing:-.03em}
+.contact p{color:var(--muted);margin-top:18px;max-width:26em}
+.clist{border-top:1px solid var(--line)}
+.clist a{display:grid;grid-template-columns:130px minmax(0,1fr) 22px;gap:16px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:clamp(18px,2.2vw,22px)}
+.clist a span:first-child{font-size:15px;color:var(--muted)}
+.clist a span:nth-child(2){overflow-wrap:anywhere}
+.clist a svg{width:20px;height:20px;color:var(--muted);transition:transform .15s,color .15s}
+.clist a:hover svg{color:var(--acc);transform:translate(2px,-2px)}
+@media (max-width:900px){.contact{grid-template-columns:1fr;gap:40px}.clist a{grid-template-columns:92px minmax(0,1fr) 20px}}
 
-/* footer */
-.foot{padding:100px 0 96px}
-.postcard{display:grid;grid-template-columns:1.25fr 1fr;background:var(--paper);color:var(--pink);border-radius:6px;box-shadow:var(--shadow);transform:rotate(-1deg);max-width:780px;margin:0 auto 60px;overflow:hidden}
-.pc-art{background:linear-gradient(180deg,#141d42 0%,#24305e 62%,#3a3f74 100%);position:relative;min-height:250px}
-.pc-art svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto}
-.pc-art .city{position:absolute;left:18px;top:14px;font:700 30px/1 var(--f-hand);color:#ffd7c2}
-.pc-text{position:relative;padding:24px 24px 22px;border-left:2px dashed rgba(28,35,71,.22);font-size:15.5px}
-.stamp{position:absolute;top:16px;right:16px;width:62px;height:74px;background:#ffb38c;padding:4px;border:4px dotted var(--paper);box-shadow:0 0 0 1px #ffb38c;transform:rotate(4deg)}
-.stamp span{display:flex;width:100%;height:100%;border:1.5px solid #18203f;align-items:center;justify-content:center;font:800 15px var(--f-display);color:#18203f}
-.pc-text .hi{font:700 27px/1.1 var(--f-hand);color:var(--paccent);margin:0 0 12px;max-width:8em}
-.pc-text p{margin:0 0 8px}
-.pc-text .clk{font:600 15px var(--f-mono)}
-.pc-to{border-bottom:1px solid rgba(28,35,71,.25);font:700 21px/1.6 var(--f-hand);margin-top:12px}
-.fbar{display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:space-between;align-items:center;color:var(--ink2);font-size:15px;border-top:1px solid var(--line);padding-top:22px}
-.fbar nav{display:flex;gap:18px;flex-wrap:wrap}
-.fbar a{text-decoration:none}
-.fbar a:hover{color:var(--peach)}
-@media (max-width:640px){.postcard{grid-template-columns:1fr}.pc-text{border-left:0;border-top:2px dashed rgba(28,35,71,.22)}}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-}
+footer{padding:36px 0 44px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:14.5px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--text)}
 </style>
 </head>
-<body class="lang-en">
+<body>
 <a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="ru">К содержимому</span></a>
 
 <header class="top">
-  <div class="wrap top-in">
-    <a class="logo" href="#home"><b>bilal<i>.</i></b><span data-lang="en">machine learning in Astana</span><span data-lang="ru">машинное обучение, Астана</span></a>
-    <nav class="nav" data-aria-en="Main navigation" data-aria-ru="Главная навигация">
-      <a href="#work"><span data-lang="en">Work</span><span data-lang="ru">Проекты</span></a>
-      <a href="#wins"><span data-lang="en">Wins</span><span data-lang="ru">Победы</span></a>
-      <a href="#achievements"><span data-lang="en">Achievements</span><span data-lang="ru">Достижения</span></a>
+  <div class="wrap">
+    <a class="brand" href="#top"><span data-lang="en">Bilal Yuldashov</span><span data-lang="ru">Билал Юлдашов</span></a>
+    <nav class="nav" data-aria-en="Sections" data-aria-ru="Разделы" aria-label="Sections">
+      <a href="#work"><span data-lang="en">Projects</span><span data-lang="ru">Проекты</span></a>
+      <a href="#wins"><span data-lang="en">Achievements</span><span data-lang="ru">Достижения</span></a>
       <a href="#about"><span data-lang="en">About</span><span data-lang="ru">Обо мне</span></a>
-      <a href="#process"><span data-lang="en">Process</span><span data-lang="ru">Процесс</span></a>
+      <a href="#contact"><span data-lang="en">Contact</span><span data-lang="ru">Контакты</span></a>
     </nav>
-    <div class="lang" role="group" data-aria-en="Language" data-aria-ru="Язык">
-      <button type="button" data-setlang="en" aria-pressed="true">EN</button>
-      <button type="button" data-setlang="ru" aria-pressed="false">RU</button>
+    <div class="tools">
+      <div class="seg" role="group" data-aria-en="Language" data-aria-ru="Язык" aria-label="Language">
+        <button type="button" data-setlang="en" aria-pressed="true">EN</button>
+        <button type="button" data-setlang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch to light theme">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
     </div>
-    <a class="btn btn-peach" href="#contact"><span data-lang="en">Get in touch</span><span data-lang="ru">Связаться</span></a>
   </div>
 </header>
 
-<div class="tools" role="group" data-aria-en="Desk tools" data-aria-ru="Инструменты стола">
-  <button type="button" id="t-sound" aria-pressed="false" data-aria-en="Sound effects" data-aria-ru="Звуки">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w-on" d="M16.5 9.5a3.5 3.5 0 0 1 0 5M19 7a7 7 0 0 1 0 10" style="display:none"/><path class="w-off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg>
-  </button>
-  <button type="button" id="t-theme" data-aria-en="Switch between night and dawn" data-aria-ru="Ночь или рассвет">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="i-moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><g class="i-sun" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
-    <span class="lbl" id="t-theme-l"></span>
-  </button>
-  <button type="button" id="t-tidy">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>
-    <span class="lbl"><span data-lang="en">Tidy up</span><span data-lang="ru">Прибрать</span></span>
-  </button>
-  <button type="button" id="t-save">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
-    <span class="lbl"><span data-lang="en">Remember</span><span data-lang="ru">Запомнить</span></span>
-  </button>
-</div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <main id="main">
-<h1 class="sr"><span data-lang="en">Bilal Yuldashov, AI/ML engineering portfolio</span><span data-lang="ru">Билал Юлдашов, портфолио AI/ML-инженера</span></h1>
-
-<section class="hero" id="home" aria-labelledby="hero-title">
-  <div class="wrap">
-    <div class="stage">
-      <button type="button" class="lamp" id="lamp" aria-pressed="true" data-aria-en="Desk lamp: on" data-aria-ru="Настольная лампа: включена">
-        <svg viewBox="0 0 96 190" aria-hidden="true">
-          <line x1="48" y1="0" x2="48" y2="118" stroke="#6a7299" stroke-width="2"/>
-          <rect x="42" y="112" width="12" height="12" rx="3" fill="#2a3462"/>
-          <path d="M26 124h44l18 40H8z" fill="#ffb38c"/>
-          <path d="M26 124h44l3 6H23z" fill="#ffd2bd"/>
-          <ellipse class="bulb-glow" cx="48" cy="166" rx="34" ry="9" fill="#ffe7d6" opacity=".9"/>
-          <circle class="bulb" cx="48" cy="168" r="9" fill="#fff4ea"/>
-        </svg>
-      </button>
-
-      <figure class="polaroid drag" data-id="polaroid" tabindex="0" style="--r:-4deg">
-        <span class="tape" aria-hidden="true"></span>
-        <img src="img/me.webp" width="600" height="800" alt="Bilal Yuldashov" fetchpriority="high">
-        <figcaption><span data-lang="en">that's me</span><span data-lang="ru">это я</span></figcaption>
-      </figure>
-
-      <div class="hero-copy">
-        <p class="hello"><span data-lang="en">hello!</span><span data-lang="ru">привет!</span></p>
-        <h2 class="hero-title" id="hero-title"><span data-lang="en">I'm Bilal.</span><span data-lang="ru">Я Билал.</span></h2>
-        <p class="lead"><span data-lang="en">I study AI/ML Engineering at Qairu University in Astana and build the product around the model: a food classifier, safer winter routes for the city, a game that teaches AI. Robotics olympiads at school, hackathons now.</span><span data-lang="ru">Учусь на AI/ML Engineering в Qairu University в Астане и делаю продукт вокруг модели: классификатор блюд, безопасные зимние маршруты для города, игру, которая учит ИИ. В школе были олимпиады по робототехнике, теперь хакатоны.</span></p>
-        <div class="hero-cta">
-          <a class="btn btn-peach" href="#work"><span data-lang="en">See my projects</span><span data-lang="ru">Смотреть проекты</span></a>
-          <a class="btn btn-ghost" href="https://t.me/haclker_777" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21.5 4.5L2.5 11.8l6.3 2.1 2.2 6.4 3.3-4.1 5 3.8z"/><path d="M8.8 13.9l8.9-6.4"/></svg>
-            <span data-lang="en">Write on Telegram</span><span data-lang="ru">Написать в Telegram</span></a>
-        </div>
-      </div>
-
-      <div class="bits">
-        <div class="medal drag drag-any" data-id="medal" tabindex="0" style="--r:12deg" role="img" data-aria-en="Medal: 1st place, IWD2025 Global Techathon" data-aria-ru="Медаль: 1 место, IWD2025 Global Techathon">
-          <span class="rib a"></span><span class="rib b"></span>
-          <span class="disc"><b>1st</b><small>IWD2025<br>Techathon</small></span>
-        </div>
-        <div class="sticky drag" data-id="sticky" tabindex="0" style="--r:5deg">
-          <p><span data-lang="en">to do:</span><span data-lang="ru">список дел:</span></p>
-          <ul>
-            <li class="done"><span data-lang="en">defend BORAN</span><span data-lang="ru">защитить БОРАН</span></li>
-            <li class="done"><span data-lang="en">88.99% top-1</span><span data-lang="ru">88.99% top-1</span></li>
-            <li><span data-lang="en">Asia Foods v2</span><span data-lang="ru">Asia Foods v2</span></li>
-            <li><span data-lang="en">Self-Control Guardian</span><span data-lang="ru">Self-Control Guardian</span></li>
-          </ul>
-        </div>
-        <div class="slip drag" data-id="slip" tabindex="0" style="--r:-3deg">
-          <p class="sh">asia-foods/eval.txt</p>
-          <dl>
-            <dt>dataset</dt><dd>CAFD, 42 dishes</dd>
-            <dt>top-1</dt><dd>88.99%</dd>
-            <dt>top-5</dt><dd>98.11%</dd>
-            <dt>demo</dt><dd>Gradio</dd>
-          </dl>
-          <p class="sf">next: more of Asia</p>
-        </div>
-        <div class="round drag drag-any" data-id="round" tabindex="0" style="--r:-8deg" role="img" data-aria-en="AI/ML engineering, Astana" data-aria-ru="AI/ML инженерия, Астана">
-          <svg viewBox="0 0 140 140" aria-hidden="true">
-            <defs><path id="circ" d="M70,70 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
-            <circle cx="70" cy="70" r="68" fill="#9dbcff"/>
-            <circle cx="70" cy="70" r="62" fill="none" stroke="#121a3a" stroke-width="1" stroke-dasharray="2 4" opacity=".5"/>
-            <text data-lang="en"><textPath href="#circ">AI/ML engineering ● Astana ● </textPath></text>
-            <text data-lang="ru"><textPath href="#circ">AI/ML инженерия ● Астана ● </textPath></text>
-            <g stroke="#121a3a" stroke-width="1.6" opacity=".9">
-              <line x1="54" y1="58" x2="86" y2="64"/><line x1="54" y1="58" x2="86" y2="78"/><line x1="54" y1="70" x2="86" y2="64"/><line x1="54" y1="70" x2="86" y2="78"/><line x1="54" y1="82" x2="86" y2="64"/><line x1="54" y1="82" x2="86" y2="78"/>
-            </g>
-            <g fill="#121a3a"><circle cx="54" cy="58" r="4.5"/><circle cx="54" cy="70" r="4.5"/><circle cx="54" cy="82" r="4.5"/><circle cx="86" cy="64" r="5"/><circle cx="86" cy="78" r="5"/></g>
-          </svg>
-        </div>
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <canvas id="map" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1 id="hero-title"><span data-lang="en">Bilal Yuldashov</span><span data-lang="ru">Билал Юлдашов</span></h1>
+      <p class="role"><span data-lang="en">AI/ML Engineering student at Qairu University, Astana</span><span data-lang="ru">Студент AI/ML Engineering в Qairu University, Астана</span></p>
+      <p class="lead"><span data-lang="en">I build the product around the model: a classifier for Central Asian dishes, safe winter routes for Astana, a game that teaches AI. Robotics olympiads at school, hackathons now.</span><span data-lang="ru">Делаю продукт вокруг модели: классификатор блюд Центральной Азии, безопасные зимние маршруты для Астаны, игру, которая учит ИИ. В школе были олимпиады по робототехнике, теперь хакатоны.</span></p>
+      <dl class="facts">
+        <div><dt>2×</dt><dd><span data-lang="en">first place at hackathons</span><span data-lang="ru">первое место на хакатонах</span></dd></div>
+        <div><dt>7.0</dt><dd>IELTS</dd></div>
+        <div><dt>17</dt><dd><span data-lang="en">certificates and diplomas</span><span data-lang="ru">грамот и сертификатов</span></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn btn-acc" href="#work"><span data-lang="en">See projects</span><span data-lang="ru">Смотреть проекты</span></a>
+        <a class="btn btn-line" href="https://t.me/haclker_777" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l6.3 2.1 2.2 6.4 3.3-4.1 5 3.8z"/><path d="m8.8 13.9 8.9-6.4"/></svg>
+          <span data-lang="en">Write on Telegram</span><span data-lang="ru">Написать в Telegram</span></a>
       </div>
     </div>
+    <figure class="hero-photo">
+      <div class="ph"><img src="img/me.webp" width="600" height="800" alt="Bilal Yuldashov" fetchpriority="high"></div>
+      <figcaption><span><span data-lang="en">Astana, Kazakhstan</span><span data-lang="ru">Астана, Казахстан</span></span><span class="num" id="clk"></span></figcaption>
+    </figure>
   </div>
+  <p class="map-note"><span data-lang="en">A* search on a street graph, the algorithm behind BORAN</span><span data-lang="ru">Поиск A* по графу улиц, алгоритм из БОРАН</span></p>
 </section>
 
-<div class="tickwrap" aria-hidden="true"><div class="ticker">
-  <div class="ticker-track" data-lang="en" id="tick-en"></div>
-  <div class="ticker-track" data-lang="ru" id="tick-ru"></div>
-</div></div>
-
-<section class="section" id="work" aria-labelledby="work-title">
+<section class="sec" id="work" aria-labelledby="work-title">
   <div class="wrap">
     <header class="sec-head">
-      <h2 class="sec-title" id="work-title"><span data-lang="en">Things I've built</span><span data-lang="ru">Что я сделал</span></h2>
-      <p class="scribble"><span data-lang="en">model → product</span><span data-lang="ru">модель → продукт</span></p>
+      <div>
+        <h2 id="work-title"><span data-lang="en">Projects</span><span data-lang="ru">Проекты</span></h2>
+        <p><span data-lang="en">From a model in a notebook to something people can open and use.</span><span data-lang="ru">От модели в ноутбуке до того, что можно открыть и пользоваться.</span></p>
+      </div>
     </header>
 
     <article class="proj" id="p-asia">
-      <div class="shot">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="screen" role="img" data-aria-en="Asia Foods demo: a photo of plov is classified as plov" data-aria-ru="Демо Asia Foods: фото плова распознано как плов">
-          <div class="bar"><i></i><i></i><i></i><span>asia-foods / demo</span></div>
-          <div class="food">
-            <div class="drop">
-              <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="94" fill="#e8ecf6"/><circle cx="100" cy="100" r="80" fill="#dde2f0"/><circle cx="100" cy="100" r="76" fill="none" stroke="#7d8dc4" stroke-width="2" stroke-dasharray="3 5"/><g id="plov"></g></svg>
-            </div>
-            <div class="out">
-              <p>prediction</p>
-              <div class="row"><span>plov</span><b style="--w:88%"></b></div>
-              <div class="row"><span>lagman</span><b style="--w:7%"></b></div>
-              <div class="row"><span>manty</span><b style="--w:3%"></b></div>
-              <div class="row"><span>beshbarmak</span><b style="--w:1%"></b></div>
-              <div class="mets"><span>top-1 88.99%</span><span>top-5 98.11%</span><span>42 dishes</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
       <div>
-        <p class="kind"><span data-lang="en">computer vision</span><span data-lang="ru">компьютерное зрение</span></p>
+        <p class="kind"><span data-lang="en">Computer vision</span><span data-lang="ru">Компьютерное зрение</span></p>
         <h3>Asia Foods</h3>
-        <p class="desc"><span data-lang="en">A photo classifier that recognises 42 Central Asian dishes, from plov to manty. Fine-tuned on ISSAI's Central Asian Food Dataset, with a Gradio demo: drop in a photo, get the dish.</span><span data-lang="ru">Классификатор фото, который узнаёт 42 блюда Центральной Азии — от плова до мантов. Дообучен на датасете ISSAI Central Asian Food Dataset, с Gradio-демо: загружаешь фото — получаешь блюдо.</span></p>
+        <p class="desc"><span data-lang="en">A photo classifier that recognises 42 Central Asian dishes, from plov to manty. Fine-tuned on ISSAI's Central Asian Food Dataset, with a Gradio demo: drop in a photo, get the dish.</span><span data-lang="ru">Классификатор фото, который узнаёт 42 блюда Центральной Азии, от плова до мантов. Дообучен на датасете ISSAI Central Asian Food Dataset, с демо на Gradio: загружаешь фото и получаешь блюдо.</span></p>
+        <div class="metrics">
+          <div><b>88.99%</b><span><span data-lang="en">top-1 accuracy on the test set</span><span data-lang="ru">точность top-1 на тесте</span></span></div>
+          <div><b>98.11%</b><span><span data-lang="en">top-5 accuracy</span><span data-lang="ru">точность top-5</span></span></div>
+          <div><b>42</b><span><span data-lang="en">dishes</span><span data-lang="ru">блюда</span></span></div>
+        </div>
         <ul class="tags"><li>Python</li><li>Transfer learning</li><li>Gradio</li><li>Kaggle GPU</li></ul>
         <details class="how">
           <summary><span data-lang="en">How I made it</span><span data-lang="ru">Как я это сделал</span></summary>
           <dl>
             <dt><span data-lang="en">Task</span><span data-lang="ru">Задача</span></dt><dd><span data-lang="en">Teach a model to tell apart dishes that look almost the same on a plate.</span><span data-lang="ru">Научить модель различать блюда, которые на тарелке выглядят почти одинаково.</span></dd>
-            <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">Fine-tuned a pretrained image classifier on the 42-class dataset using Colab and Kaggle GPUs, then wrapped it in a Gradio web demo.</span><span data-lang="ru">Дообучил предобученный классификатор изображений на 42 классах на GPU в Colab и Kaggle, затем завернул в веб-демо на Gradio.</span></dd>
-            <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">88.99% top-1 and 98.11% top-5 accuracy on the test set. Next up: dishes from Russia, China and the rest of Asia.</span><span data-lang="ru">88.99% top-1 и 98.11% top-5 на тестовой выборке. Дальше: блюда России, Китая и остальной Азии.</span></dd>
+            <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">Fine-tuned a pretrained image classifier on the 42-class dataset using Colab and Kaggle GPUs, then wrapped it in a Gradio web demo.</span><span data-lang="ru">Дообучил предобученный классификатор изображений на 42 классах на GPU в Colab и Kaggle, затем сделал веб-демо на Gradio.</span></dd>
+            <dt><span data-lang="en">Next</span><span data-lang="ru">Дальше</span></dt><dd><span data-lang="en">Dishes from Russia, China and the rest of Asia.</span><span data-lang="ru">Блюда России, Китая и остальной Азии.</span></dd>
           </dl>
         </details>
       </div>
+      <div class="media" role="img" data-aria-en="Asia Foods prediction: plov 88 percent, lagman 7, manty 3, beshbarmak 1" data-aria-ru="Предсказание Asia Foods: плов 88 процентов, лагман 7, манты 3, бешбармак 1">
+        <div class="bar"><span>asia-foods / predict</span><span>42 classes</span></div>
+        <div class="pred">
+          <div class="drop" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="12" width="48" height="40" rx="4"/><circle cx="23" cy="26" r="5"/><path d="m10 48 15-15 10 10 7-7 12 12"/></svg>
+            <span>photo.jpg</span>
+          </div>
+          <div class="bars">
+            <p>prediction</p>
+            <div class="bar-row hi"><span><span data-lang="en">plov</span><span data-lang="ru">плов</span></span><i><b style="--w:88%"></b></i><em>0.88</em></div>
+            <div class="bar-row"><span><span data-lang="en">lagman</span><span data-lang="ru">лагман</span></span><i><b style="--w:7%"></b></i><em>0.07</em></div>
+            <div class="bar-row"><span><span data-lang="en">manty</span><span data-lang="ru">манты</span></span><i><b style="--w:3%"></b></i><em>0.03</em></div>
+            <div class="bar-row"><span><span data-lang="en">beshbarmak</span><span data-lang="ru">бешбармак</span></span><i><b style="--w:1%"></b></i><em>0.01</em></div>
+          </div>
+        </div>
+      </div>
     </article>
 
-    <article class="proj flip" id="p-boran">
-      <div class="shot">
-        <span class="tape blue" aria-hidden="true"></span>
-        <a class="screen shotlink" href="https://befpgfqzxitunj2kma6ebo.streamlit.app" target="_blank" rel="noopener" data-aria-en="Open the BORAN live demo" data-aria-ru="Открыть живое демо БОРАН">
-          <div class="bar"><i></i><i></i><i></i><span>boran / live demo</span></div>
-          <img src="img/boran.webp" width="1200" height="750" loading="lazy" alt="BORAN: a safe route across Astana and five pathfinding algorithms compared">
-        </a>
-      </div>
+    <article class="proj" id="p-boran">
       <div>
-        <p class="kind"><span data-lang="en">team project, AI algorithms</span><span data-lang="ru">командный проект, алгоритмы ИИ</span></p>
+        <p class="kind"><span data-lang="en">Team project, AI algorithms</span><span data-lang="ru">Командный проект, алгоритмы ИИ</span></p>
         <h3><span data-lang="en">BORAN</span><span data-lang="ru">БОРАН</span></h3>
         <p class="desc"><span data-lang="en">In an Astana winter you can't see ice under the snow. BORAN reads the last 12 hours of weather, estimates how slippery each street is, builds a safe route on the real street graph and advises whether to walk, wait or take the bus.</span><span data-lang="ru">Зимой в Астане лёд под снегом не видно. БОРАН по погоде за последние 12 часов оценивает, насколько скользкая каждая улица, строит безопасный маршрут по настоящему графу улиц и советует: идти сейчас, переждать или ехать автобусом.</span></p>
+        <div class="metrics">
+          <div><b>−47.6%</b><span><span data-lang="en">nodes expanded by A* vs UCS</span><span data-lang="ru">узлов у A* по сравнению с UCS</span></span></div>
+          <div><b>−21.4%</b><span><span data-lang="en">chance to slip on the safe route</span><span data-lang="ru">шанс поскользнуться на безопасном маршруте</span></span></div>
+          <div><b>47</b><span><span data-lang="en">tests</span><span data-lang="ru">тестов</span></span></div>
+        </div>
         <ul class="tags"><li>Python</li><li>Streamlit</li><li>HMM</li><li>Naive Bayes</li><li>A*</li><li>MDP</li></ul>
         <details class="how">
           <summary><span data-lang="en">How I made it</span><span data-lang="ru">Как я это сделал</span></summary>
           <dl>
             <dt><span data-lang="en">Task</span><span data-lang="ru">Задача</span></dt><dd><span data-lang="en">AI Fundamentals final project: solve a real problem with at least three algorithms from the course.</span><span data-lang="ru">Финальный проект по Основам ИИ: решить реальную проблему минимум тремя алгоритмами из курса.</span></dd>
             <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">A team of four. The algorithms work as a chain: an HMM estimates hidden ice from the weather, Naive Bayes scores each street, A* finds the safe route (compared with BFS, DFS, UCS and Greedy), and an MDP decides what to do. Plus ice reports from people and a night dispatcher for sand trucks.</span><span data-lang="ru">Команда из четырёх человек. Алгоритмы работают цепочкой: HMM по погоде оценивает скрытый лёд, наивный Байес считает риск каждой улицы, A* строит безопасный маршрут (в сравнении с BFS, DFS, UCS и Greedy), а MDP решает, что делать. Плюс отметки льда от людей и ночной диспетчер пескоразбрасывателей.</span></dd>
-            <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">On 25 random routes A* expanded 47.6% fewer nodes than UCS with the same optimal cost. The safe route is 4.7% longer but cuts the chance to slip by 21.4%. Covered by 47 tests.</span><span data-lang="ru">На 25 случайных маршрутах A* раскрыл на 47,6% меньше узлов, чем UCS, при той же оптимальной стоимости. Безопасный маршрут длиннее на 4,7%, зато шанс поскользнуться ниже на 21,4%. 47 тестов.</span></dd>
-            <dt><span data-lang="en">My part</span><span data-lang="ru">Моя часть</span></dt><dd><span data-lang="en">At the defense I presented the problem and ran the full live demo of the site.</span><span data-lang="ru">На защите я рассказывал постановку задачи и вёл полное живое демо сайта.</span></dd>
+            <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">On 25 random routes A* expanded 47.6% fewer nodes than UCS with the same optimal cost. The safe route is 4.7% longer but cuts the chance to slip by 21.4%.</span><span data-lang="ru">На 25 случайных маршрутах A* раскрыл на 47,6% меньше узлов, чем UCS, при той же оптимальной стоимости. Безопасный маршрут длиннее на 4,7%, зато шанс поскользнуться ниже на 21,4%.</span></dd>
+            <dt><span data-lang="en">My part</span><span data-lang="ru">Моя часть</span></dt><dd><span data-lang="en">At the defense I presented the problem and ran the full live demo.</span><span data-lang="ru">На защите рассказывал постановку задачи и вёл полное живое демо.</span></dd>
           </dl>
         </details>
         <div class="plinks">
-          <a class="btn btn-peach" href="https://befpgfqzxitunj2kma6ebo.streamlit.app" target="_blank" rel="noopener"><span data-lang="en">Open the live demo</span><span data-lang="ru">Открыть демо</span></a>
+          <a class="btn btn-acc btn-sm" href="https://befpgfqzxitunj2kma6ebo.streamlit.app" target="_blank" rel="noopener"><span data-lang="en">Open the live demo</span><span data-lang="ru">Открыть демо</span></a>
         </div>
-        <p class="pnote"><span data-lang="en">The demo runs on a free server and may take about half a minute to wake up.</span><span data-lang="ru">Демо работает на бесплатном сервере, может «просыпаться» около полуминуты.</span></p>
+        <p class="pnote"><span data-lang="en">Runs on a free server: it may take about half a minute to wake up.</span><span data-lang="ru">Работает на бесплатном сервере: может просыпаться около полуминуты.</span></p>
       </div>
+      <a class="media" href="https://befpgfqzxitunj2kma6ebo.streamlit.app" target="_blank" rel="noopener" data-aria-en="Open the BORAN live demo" data-aria-ru="Открыть живое демо БОРАН" aria-label="Open the BORAN live demo">
+        <div class="bar"><span>boran / live demo</span><span>streamlit</span></div>
+        <img src="img/boran.webp" width="1200" height="749" loading="lazy" alt="BORAN: a safe route across Astana and five pathfinding algorithms compared">
+      </a>
     </article>
 
     <article class="proj" id="p-oyna">
-      <div class="shot">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="screen" role="img" data-aria-en="Oyna app screens: want to play, games list, match day" data-aria-ru="Экраны Oyna: хочу играть, список игр, день матча">
-          <div class="bar"><i></i><i></i><i></i><span>oyna / phone app</span></div>
-          <img src="img/oyna.webp" width="1200" height="760" loading="lazy" alt="">
-        </div>
-      </div>
       <div>
-        <p class="kind"><span data-lang="en">startup with friends, full-stack</span><span data-lang="ru">стартап с друзьями, full-stack</span></p>
+        <p class="kind"><span data-lang="en">Startup with friends, full-stack</span><span data-lang="ru">Стартап с друзьями, full-stack</span></p>
         <h3>Oyna</h3>
         <p class="desc"><span data-lang="en">A community app for pickup football in Turkistan. Say when and where you want to play, join a game or gather your own, chat with the team, and after the match the result turns into XP, levels and a reliability score.</span><span data-lang="ru">Приложение-сообщество для любительского футбола в Туркестане. Говоришь, когда и где хочешь играть, записываешься в игру или собираешь свою, общаешься с командой, а после матча результат превращается в опыт, уровни и рейтинг надёжности.</span></p>
         <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>PWA</li></ul>
@@ -716,22 +463,19 @@ textarea.field{resize:vertical;min-height:80px}
           <dl>
             <dt><span data-lang="en">Task</span><span data-lang="ru">Задача</span></dt><dd><span data-lang="en">Make it easy to find people to play with in Turkistan, and keep every player's history in one place.</span><span data-lang="ru">Чтобы в Туркестане было легко найти, с кем поиграть, а история каждого игрока хранилась в одном месте.</span></dd>
             <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">A Next.js 15 app on PostgreSQL and Prisma: matches with a waiting list, match chat, teams, pitches with an owner dashboard, an admin panel and a Telegram bot for notifications. Joining locks the match row, so two people can't take the last spot.</span><span data-lang="ru">Приложение на Next.js 15, PostgreSQL и Prisma: матчи с листом ожидания, чат матча, команды, поля с кабинетом владельца, админ-панель и Telegram-бот для уведомлений. При записи строка матча блокируется, поэтому двое не займут последнее место.</span></dd>
-            <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">Works as an app you install from the browser, no App Store needed. I build it together with a team of friends in Turkistan.</span><span data-lang="ru">Ставится на телефон прямо из браузера, без App Store. Делаю вместе с командой друзей в Туркестане.</span></dd>
+            <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">Installs from the browser like an app, no App Store needed. Built together with a team of friends in Turkistan.</span><span data-lang="ru">Ставится на телефон прямо из браузера, без App Store. Делаю вместе с командой друзей в Туркестане.</span></dd>
           </dl>
         </details>
       </div>
+      <div class="media" role="img" data-aria-en="Oyna app screens: want to play, games list, match day" data-aria-ru="Экраны Oyna: хочу играть, список игр, день матча">
+        <div class="bar"><span>oyna / phone app</span><span>pwa</span></div>
+        <img src="img/oyna.webp" width="1200" height="760" loading="lazy" alt="">
+      </div>
     </article>
 
-    <article class="proj flip" id="p-qala">
-      <div class="shot">
-        <span class="tape" aria-hidden="true"></span>
-        <a class="screen shotlink" href="https://b21657934-wq.github.io/qadam-city/" target="_blank" rel="noopener" data-aria-en="Play QAI-QALA" data-aria-ru="Играть в QAI-QALA">
-          <div class="bar"><i></i><i></i><i></i><span>qai-qala / exhibition card</span></div>
-          <img src="img/qala.webp" width="1200" height="675" loading="lazy" alt="QAI-QALA exhibition card with the comic cover and QR codes">
-        </a>
-      </div>
+    <article class="proj" id="p-qala">
       <div>
-        <p class="kind"><span data-lang="en">educational game, team of two</span><span data-lang="ru">обучающая игра, команда из двух</span></p>
+        <p class="kind"><span data-lang="en">Educational game, team of two</span><span data-lang="ru">Обучающая игра, команда из двух</span></p>
         <h3>QAI-QALA</h3>
         <p class="desc"><span data-lang="en">A blizzard reaches Astana in ten days. Each day the robot Qadam learns one AI topic from the course and powers one system of the city. Read it as an interactive web book, play it as a 3D game or flip through the 25-page comic.</span><span data-lang="ru">Через десять дней на Астану обрушится буран. Каждый день робот Qadam изучает одну тему ИИ из курса и запускает одну систему города. Можно читать как интерактивную веб-книгу, играть как в 3D-игру или листать комикс на 25 страниц.</span></p>
         <ul class="tags"><li>3D web game</li><li>Game design</li><li>GitHub Pages</li></ul>
@@ -739,31 +483,25 @@ textarea.field{resize:vertical;min-height:80px}
           <summary><span data-lang="en">How I made it</span><span data-lang="ru">Как я это сделал</span></summary>
           <dl>
             <dt><span data-lang="en">Task</span><span data-lang="ru">Задача</span></dt><dd><span data-lang="en">"Create your own AI book": explain the course's AI methods in an original way.</span><span data-lang="ru">«Создай свою книгу об ИИ»: объяснить методы ИИ из курса по-своему.</span></dd>
-            <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">With my teammate Shakhrukh we built two versions, an islands map and a smart city, and kept the one that explained things better.</span><span data-lang="ru">С напарником Шахрухом сделали две версии — карту островов и умный город — и сравнили, какая объясняет лучше.</span></dd>
+            <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">With my teammate Shakhrukh we built two versions, an islands map and a smart city, and kept the one that explained things better.</span><span data-lang="ru">С напарником Шахрухом сделали две версии, карту островов и умный город, и оставили ту, что объясняет лучше.</span></dd>
             <dt><span data-lang="en">Result</span><span data-lang="ru">Итог</span></dt><dd><span data-lang="en">Live on GitHub Pages together with the book, comic and poster.</span><span data-lang="ru">Работает на GitHub Pages вместе с книгой, комиксом и постером.</span></dd>
           </dl>
         </details>
         <div class="plinks">
-          <a class="btn btn-peach" href="https://b21657934-wq.github.io/qadam-city/" target="_blank" rel="noopener"><span data-lang="en">Play the game</span><span data-lang="ru">Играть</span></a>
-          <a class="btn btn-ghost" href="https://b21657934-wq.github.io/qadam-city/#book" target="_blank" rel="noopener"><span data-lang="en">Book</span><span data-lang="ru">Книга</span></a>
-          <a class="btn btn-ghost" href="https://b21657934-wq.github.io/qadam-city/comic.html" target="_blank" rel="noopener"><span data-lang="en">Comic</span><span data-lang="ru">Комикс</span></a>
+          <a class="btn btn-acc btn-sm" href="https://b21657934-wq.github.io/qadam-city/" target="_blank" rel="noopener"><span data-lang="en">Play the game</span><span data-lang="ru">Играть</span></a>
+          <a class="btn btn-line btn-sm" href="https://b21657934-wq.github.io/qadam-city/#book" target="_blank" rel="noopener"><span data-lang="en">Book</span><span data-lang="ru">Книга</span></a>
+          <a class="btn btn-line btn-sm" href="https://b21657934-wq.github.io/qadam-city/comic.html" target="_blank" rel="noopener"><span data-lang="en">Comic</span><span data-lang="ru">Комикс</span></a>
         </div>
       </div>
+      <a class="media" href="https://b21657934-wq.github.io/qadam-city/" target="_blank" rel="noopener" data-aria-en="Play QAI-QALA" data-aria-ru="Играть в QAI-QALA" aria-label="Play QAI-QALA">
+        <div class="bar"><span>qai-qala / exhibition card</span><span>github pages</span></div>
+        <img src="img/qala.webp" width="1200" height="675" loading="lazy" alt="QAI-QALA exhibition card with the comic cover and QR codes">
+      </a>
     </article>
 
     <article class="proj" id="p-barber">
-      <div class="shot">
-        <span class="tape blue" aria-hidden="true"></span>
-        <div class="screen" role="img" data-aria-en="BarberSync schedule with bookings for three barbers" data-aria-ru="Расписание BarberSync с записями к трём мастерам">
-          <div class="bar"><i></i><i></i><i></i><span>barbersync / schedule</span></div>
-          <div class="sched">
-            <div class="sched-head"><b><span data-lang="en">Today</span><span data-lang="ru">Сегодня</span></b><span><span data-lang="en">+ New booking</span><span data-lang="ru">+ Новая запись</span></span></div>
-            <div class="grid" id="sgrid"></div>
-          </div>
-        </div>
-      </div>
       <div>
-        <p class="kind"><span data-lang="en">full-stack web app</span><span data-lang="ru">full-stack веб-приложение</span></p>
+        <p class="kind"><span data-lang="en">Full-stack web app</span><span data-lang="ru">Full-stack веб-приложение</span></p>
         <h3>BarberSync</h3>
         <p class="desc"><span data-lang="en">Online booking for a barbershop. Clients pick a barber and a time; the shop gets a timetable, a small CRM and analytics in one place.</span><span data-lang="ru">Онлайн-запись в барбершоп. Клиент выбирает мастера и время, а барбершоп получает расписание, мини-CRM и аналитику в одном месте.</span></p>
         <ul class="tags"><li>Next.js</li><li>CRM</li><li>Analytics</li></ul>
@@ -772,409 +510,272 @@ textarea.field{resize:vertical;min-height:80px}
           <dl>
             <dt><span data-lang="en">Task</span><span data-lang="ru">Задача</span></dt><dd><span data-lang="en">Replace bookings by phone call with a site that also helps run the shop.</span><span data-lang="ru">Заменить запись по звонку сайтом, который ещё и помогает вести барбершоп.</span></dd>
             <dt><span data-lang="en">Approach</span><span data-lang="ru">Решение</span></dt><dd><span data-lang="en">Built on Next.js 14: booking flow, barber timetables, a client base and analytics.</span><span data-lang="ru">Сделал на Next.js 14: запись, расписание мастеров, база клиентов и аналитика.</span></dd>
-            <dt><span data-lang="en">Next</span><span data-lang="ru">Дальше</span></dt><dd><span data-lang="en">A redesign of the interface.</span><span data-lang="ru">Редизайн интерфейса.</span></dd>
           </dl>
         </details>
+      </div>
+      <div class="media" role="img" data-aria-en="BarberSync schedule with bookings for three barbers" data-aria-ru="Расписание BarberSync с записями к трём мастерам">
+        <div class="bar"><span>barbersync / schedule</span><span>next.js 14</span></div>
+        <div class="sched">
+          <div class="sched-top"><b><span data-lang="en">Today</span><span data-lang="ru">Сегодня</span></b><i class="nb"><span data-lang="en">+ New booking</span><span data-lang="ru">+ Новая запись</span></i></div>
+          <div class="sgrid">
+            <div></div><div class="h">Arman</div><div class="h">Daulet</div><div class="h">Timur</div>
+            <div class="t" style="grid-row:2">10:00</div><div class="t" style="grid-row:3">11:00</div><div class="t" style="grid-row:4">12:00</div><div class="t" style="grid-row:5">13:00</div><div class="t" style="grid-row:6">14:00</div><div class="t" style="grid-row:7">15:00</div>
+            <div class="bk" style="grid-column:2;grid-row:2">Fade<small>Askar</small></div>
+            <div class="bk alt" style="grid-column:3;grid-row:2 / span 2">Classic cut<small>Erlan</small></div>
+            <div class="bk" style="grid-column:4;grid-row:3">Beard trim<small>Nurlan</small></div>
+            <div class="bk" style="grid-column:2;grid-row:4 / span 2">Fade + beard<small>Dias</small></div>
+            <div class="bk alt" style="grid-column:4;grid-row:5">Kids cut<small>Ali</small></div>
+            <div class="bk" style="grid-column:3;grid-row:6">Buzz cut<small>Marat</small></div>
+          </div>
+        </div>
       </div>
     </article>
 
     <h3 class="sub"><span data-lang="en">More builds</span><span data-lang="ru">Ещё проекты</span></h3>
-    <div class="cards">
-      <article class="icard"><span class="pin" style="--pc:#f39cb4"></span>
-        <p class="kind"><span data-lang="en">robot simulation</span><span data-lang="ru">симуляция робота</span></p>
+    <div class="rows">
+      <article>
+        <p class="kind"><span data-lang="en">Robot simulation</span><span data-lang="ru">Симуляция робота</span></p>
         <h4>Mini Warehouse Picker</h4>
-        <p><span data-lang="en">An autonomous warehouse robot that plans paths with BFS, updates its beliefs with Bayesian inference and makes decisions with an MDP. Shown as a first-person 3D video made in Blender.</span><span data-lang="ru">Автономный складской робот: строит путь через BFS, обновляет свои предположения байесовским выводом и принимает решения через MDP. Показан в 3D-видео от первого лица, сделанном в Blender.</span></p>
+        <p class="d"><span data-lang="en">An autonomous warehouse robot that plans paths with BFS, updates its beliefs with Bayesian inference and makes decisions with an MDP. Shown as a first-person 3D video made in Blender.</span><span data-lang="ru">Автономный складской робот: строит путь через BFS, обновляет свои предположения байесовским выводом и принимает решения через MDP. Показан в 3D-видео от первого лица, сделанном в Blender.</span></p>
         <ul class="tags"><li>BFS</li><li>Bayes</li><li>MDP</li><li>Blender</li></ul>
       </article>
-      <article class="icard"><span class="pin" style="--pc:#ffb38c"></span>
-        <p class="kind"><span data-lang="en">computer vision</span><span data-lang="ru">компьютерное зрение</span></p>
+      <article>
+        <p class="kind"><span data-lang="en">Computer vision</span><span data-lang="ru">Компьютерное зрение</span></p>
         <h4>Finger Paint</h4>
-        <p><span data-lang="en">Write in the air and it appears on screen. Through the webcam a pose model finds 33 points on the body, follows the tip of your index finger, and whatever you draw in the air shows up on a board on the laptop.</span><span data-lang="ru">Пишешь в воздухе — и это появляется на экране. Через веб-камеру модель находит 33 точки на теле, следит за кончиком указательного пальца, и всё, что рисуешь в воздухе, появляется на доске на ноутбуке.</span></p>
+        <p class="d"><span data-lang="en">Write in the air and it appears on screen. Through the webcam a pose model finds 33 points on the body, follows the tip of your index finger, and whatever you draw in the air shows up on a board on the laptop.</span><span data-lang="ru">Пишешь в воздухе, и это появляется на экране. Через веб-камеру модель находит 33 точки на теле, следит за кончиком указательного пальца, и всё, что рисуешь в воздухе, появляется на доске на ноутбуке.</span></p>
         <ul class="tags"><li>Pose estimation</li><li>33 landmarks</li><li>Webcam</li></ul>
       </article>
-      <article class="icard"><span class="pin" style="--pc:#9dbcff"></span>
-        <p class="kind"><span data-lang="en">computer vision</span><span data-lang="ru">компьютерное зрение</span></p>
+      <article>
+        <p class="kind"><span data-lang="en">Computer vision</span><span data-lang="ru">Компьютерное зрение</span></p>
         <h4>Virtual Try-On</h4>
-        <p><span data-lang="en">Real-time 2D clothes try-on from a webcam: MediaPipe Pose finds the body, OpenCV fits the garment onto it. Next step: a live, photorealistic AI try-on.</span><span data-lang="ru">Примерка одежды в реальном времени с веб-камеры: MediaPipe Pose находит тело, OpenCV накладывает вещь. Следующий шаг — живая фотореалистичная AI-примерка.</span></p>
+        <p class="d"><span data-lang="en">Real-time 2D clothes try-on from a webcam: MediaPipe Pose finds the body, OpenCV fits the garment onto it. Next step: a live, photorealistic AI try-on.</span><span data-lang="ru">Примерка одежды в реальном времени с веб-камеры: MediaPipe Pose находит тело, OpenCV накладывает вещь. Следующий шаг: живая фотореалистичная AI-примерка.</span></p>
         <ul class="tags"><li>Python</li><li>OpenCV</li><li>MediaPipe</li></ul>
       </article>
-      <article class="icard"><span class="pin" style="--pc:#ffb38c"></span>
+      <article>
         <p class="kind"><span data-lang="en">iOS app</span><span data-lang="ru">iOS-приложение</span></p>
         <h4>AI Self-Control Guardian <span class="wip"><span data-lang="en">in progress</span><span data-lang="ru">в работе</span></span></h4>
-        <p><span data-lang="en">A native iPhone app for self-control: it shields distracting apps through Screen Time, backed by a Python API. Built and tested phase by phase on my own iPhone.</span><span data-lang="ru">Нативное приложение для iPhone про самоконтроль: блокирует отвлекающие приложения через Screen Time, с бэкендом на Python. Собираю и тестирую по этапам на своём iPhone.</span></p>
+        <p class="d"><span data-lang="en">A native iPhone app for self-control: it shields distracting apps through Screen Time, backed by a Python API. Built and tested phase by phase on my own iPhone.</span><span data-lang="ru">Нативное приложение для iPhone про самоконтроль: блокирует отвлекающие приложения через Screen Time, с бэкендом на Python. Собираю и тестирую по этапам на своём iPhone.</span></p>
         <ul class="tags"><li>Swift</li><li>SwiftUI</li><li>FastAPI</li><li>Python</li></ul>
       </article>
-      <article class="icard"><span class="pin" style="--pc:#c6b7ff"></span>
-        <p class="kind"><span data-lang="en">habit tracker</span><span data-lang="ru">трекер привычек</span></p>
+      <article>
+        <p class="kind"><span data-lang="en">Habit tracker</span><span data-lang="ru">Трекер привычек</span></p>
         <h4>min-do</h4>
-        <p><span data-lang="en">A private home-screen app for me and four friends to track daily, weekly and monthly practices, with a shared check-in every evening. Everyone sees only their own marks.</span><span data-lang="ru">Закрытое приложение на главном экране для меня и четырёх друзей: отмечаем ежедневные, недельные и месячные практики, вечером общая проверка. Каждый видит только свои отметки.</span></p>
+        <p class="d"><span data-lang="en">A private home-screen app for me and four friends to track daily, weekly and monthly practices, with a shared check-in every evening. Everyone sees only their own marks.</span><span data-lang="ru">Закрытое приложение на главном экране для меня и четырёх друзей: отмечаем ежедневные, недельные и месячные практики, вечером общая проверка. Каждый видит только свои отметки.</span></p>
         <ul class="tags"><li>PWA</li><li>Web</li></ul>
       </article>
-      <article class="icard"><span class="pin" style="--pc:#f39cb4"></span>
-        <p class="kind"><span data-lang="en">Telegram mini app</span><span data-lang="ru">мини-приложение Telegram</span></p>
+      <article>
+        <p class="kind"><span data-lang="en">Telegram mini app</span><span data-lang="ru">Мини-приложение Telegram</span></p>
         <h4>NIS Chess <span class="wip"><span data-lang="en">in progress</span><span data-lang="ru">в работе</span></span></h4>
-        <p><span data-lang="en">Chess for NIS students: play your classmates, climb the school rating, and become MVP of the month.</span><span data-lang="ru">Шахматы для учеников НИШ: играешь с одноклассниками, поднимаешься в школьном рейтинге и становишься MVP месяца.</span></p>
+        <p class="d"><span data-lang="en">Chess for NIS students: play your classmates, climb the school rating, and become MVP of the month.</span><span data-lang="ru">Шахматы для учеников НИШ: играешь с одноклассниками, поднимаешься в школьном рейтинге и становишься MVP месяца.</span></p>
         <ul class="tags"><li>Telegram Mini App</li><li>Web</li></ul>
       </article>
     </div>
-  </div>
-</section>
 
-<section class="section" id="toolbox" aria-labelledby="tb-title">
-  <div class="wrap toolbox">
-    <div>
-      <p class="scribble"><span data-lang="en">stuck on my laptop</span><span data-lang="ru">наклейки на ноутбуке</span></p>
-      <h2 class="sec-title" id="tb-title" style="margin:10px 0 18px"><span data-lang="en">Toolbox</span><span data-lang="ru">Инструменты</span></h2>
-      <p><span data-lang="en">The number shows how many projects on this page use it. Peel a sticker off and move it around.</span><span data-lang="ru">Число показывает, в скольких проектах на этой странице он используется. Стикер можно отклеить и подвигать.</span></p>
-    </div>
-    <div class="lid" id="lid" role="list" data-aria-en="Tools and languages" data-aria-ru="Инструменты и языки"></div>
-  </div>
-</section>
-
-<section class="section" id="about" aria-labelledby="about-title">
-  <div class="wrap about">
-    <div class="about-copy">
-      <p class="scribble"><span data-lang="en">a few things about me</span><span data-lang="ru">немного обо мне</span></p>
-      <h2 class="sec-title" id="about-title" style="margin-top:10px"><span data-lang="en">Hi, I'm Bilal</span><span data-lang="ru">Привет, я Билал</span></h2>
-      <ul class="facts">
-        <li><span data-lang="en">AI/ML Engineering student at Qairu University, class of 2029</span><span data-lang="ru">Студент AI/ML Engineering в Qairu University, выпуск 2029</span></li>
-        <li><span data-lang="en">NIS graduate from Turkestan, now living in Astana</span><span data-lang="ru">Выпускник НИШ в Туркестане, сейчас живу в Астане</span></li>
-        <li><span data-lang="en">Languages: English, Russian, Kazakh</span><span data-lang="ru">Языки: английский, русский, казахский</span></li>
-      </ul>
-      <div class="hl">
-        <div><b>7.0</b><span>IELTS</span></div>
-        <div class="hl2"><b><span data-lang="en">Years</span><span data-lang="ru">Годы</span></b><span><span data-lang="en">of teaching English</span><span data-lang="ru">преподавания английского</span></span></div>
-      </div>
-      <p><span data-lang="en">I like taking an experiment out of the notebook and turning it into something people can use. Since school I've been competing in robotics, space olympiads and hackathons, and for years I've been teaching English.</span><span data-lang="ru">Люблю вытаскивать эксперимент из ноутбука и превращать его в то, чем можно пользоваться. Со школы участвую в соревнованиях — робототехника, космос, хакатоны — и уже не первый год преподаю английский.</span></p>
-      <a class="btn btn-peach" href="#contact" style="margin-top:10px"><span data-lang="en">Say hello</span><span data-lang="ru">Написать мне</span></a>
-    </div>
-    <div class="about-side">
-    <figure class="gradpic">
-      <span class="tape blue" aria-hidden="true"></span>
-      <img src="img/grad.webp" width="900" height="777" loading="lazy" alt="NIS Turkestan graduates of 2026 holding the school banner">
-      <figcaption><span data-lang="en">class of 2026, NIS Turkestan</span><span data-lang="ru">выпуск 2026, НИШ Туркестан</span></figcaption>
-    </figure>
-    <div class="mcard">
-      <div class="mh"><b>model card</b><span>v2026.12</span></div>
-      <dl>
-        <dt>name</dt><dd>bilal-yuldashov</dd>
-        <dt><span data-lang="en">task</span><span data-lang="ru">задача</span></dt><dd><span data-lang="en">turning data into working products</span><span data-lang="ru">превращать данные в работающие продукты</span></dd>
-        <dt><span data-lang="en">pretrained on</span><span data-lang="ru">предобучен на</span></dt><dd><span data-lang="en">NIS Turkestan, WRO robotics, olympiads</span><span data-lang="ru">НИШ Туркестан, WRO, олимпиады</span></dd>
-        <dt><span data-lang="en">fine-tuning</span><span data-lang="ru">дообучение</span></dt><dd><span data-lang="en">AI/ML Engineering at Qairu, until 2029</span><span data-lang="ru">AI/ML Engineering в Qairu, до 2029</span></dd>
-        <dt><span data-lang="en">stack</span><span data-lang="ru">стек</span></dt><dd>Python, C, Go, SQL</dd>
-        <dt><span data-lang="en">deployed in</span><span data-lang="ru">развёрнут в</span></dt><dd><span data-lang="en">Astana, Kazakhstan</span><span data-lang="ru">Астана, Казахстан</span></dd>
-        <dt><span data-lang="en">intended use</span><span data-lang="ru">назначение</span></dt><dd><span data-lang="en">projects, hackathons, teaching English</span><span data-lang="ru">проекты, хакатоны, преподавание английского</span></dd>
-        <dt><span data-lang="en">limitations</span><span data-lang="ru">ограничения</span></dt><dd><span data-lang="en">still learning Go</span><span data-lang="ru">Go пока изучаю</span></dd>
-      </dl>
-      <button type="button" class="infer" id="infer"><span data-lang="en">▶ run inference</span><span data-lang="ru">▶ запустить инференс</span></button>
-      <p class="mout" id="mout" aria-live="polite"></p>
-    </div>
+    <h3 class="sub"><span data-lang="en">Tools I use</span><span data-lang="ru">Чем пользуюсь</span></h3>
+    <div class="skills">
+      <div><h3><span data-lang="en">Languages</span><span data-lang="ru">Языки</span></h3><ul><li>Python</li><li>C</li><li>Go</li><li>SQL</li><li>TypeScript</li><li>Swift</li></ul></div>
+      <div><h3><span data-lang="en">ML and vision</span><span data-lang="ru">ML и зрение</span></h3><ul><li>Transfer learning</li><li>OpenCV</li><li>MediaPipe</li><li>Gradio</li><li>Kaggle, Colab</li></ul></div>
+      <div><h3><span data-lang="en">AI algorithms</span><span data-lang="ru">Алгоритмы ИИ</span></h3><ul><li>A*, UCS, BFS</li><li>HMM</li><li>Naive Bayes</li><li>MDP</li></ul></div>
+      <div><h3><span data-lang="en">Web and apps</span><span data-lang="ru">Веб и приложения</span></h3><ul><li>Next.js, React</li><li>PostgreSQL, Prisma</li><li>FastAPI</li><li>Streamlit</li><li>SwiftUI</li></ul></div>
+      <div><h3><span data-lang="en">Tools</span><span data-lang="ru">Инструменты</span></h3><ul><li>Git, GitHub</li><li>Blender</li></ul></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="wins" aria-labelledby="wins-title">
+<section class="sec" id="wins" aria-labelledby="wins-title">
   <div class="wrap">
     <header class="sec-head">
-      <p class="scribble pre"><span data-lang="en">pages from my notebook</span><span data-lang="ru">страницы из блокнота</span></p>
-      <h2 class="sec-title" id="wins-title"><span data-lang="en">Wins &amp; certificates</span><span data-lang="ru">Победы и грамоты</span></h2>
-    </header>
-    <div class="book" id="book" tabindex="0" role="group" data-aria-en="Notebook of wins. Use the arrow keys to turn pages." data-aria-ru="Блокнот побед. Листайте стрелками.">
-      <div class="spread" id="spread">
-        <div class="pslot lp" id="pl"></div>
-        <div class="pslot rp" id="pr"></div>
+      <div>
+        <h2 id="wins-title"><span data-lang="en">Wins and certificates</span><span data-lang="ru">Победы и грамоты</span></h2>
+        <p><span data-lang="en">The main wins, page by page, with the certificates.</span><span data-lang="ru">Главные победы, страница за страницей, вместе с грамотами.</span></p>
       </div>
+    </header>
+    <div class="book" id="book" tabindex="0" role="group" data-aria-en="Notebook of wins. Use the arrow keys to turn pages." data-aria-ru="Блокнот побед. Листайте стрелками." aria-label="Notebook of wins. Use the arrow keys to turn pages.">
+      <div class="spread" id="spread"><div class="slot" id="pl"></div><div class="slot" id="pr"></div></div>
     </div>
     <div class="book-nav">
-      <button type="button" id="bprev" data-aria-en="Previous page" data-aria-ru="Предыдущая страница">←</button>
+      <button type="button" id="bprev" data-aria-en="Previous page" data-aria-ru="Предыдущая страница" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
       <output id="bstat" aria-live="polite"></output>
-      <button type="button" id="bnext" data-aria-en="Next page" data-aria-ru="Следующая страница">→</button>
-      <p class="book-hint"><span data-lang="en">Tap a page, swipe, or use ← →</span><span data-lang="ru">Нажмите на страницу, смахните или используйте ← →</span></p>
+      <button type="button" id="bnext" data-aria-en="Next page" data-aria-ru="Следующая страница" aria-label="Next page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-    <div class="archive" id="archive">
-      <button type="button" class="btn btn-ghost" id="atoggle" aria-expanded="false" aria-controls="agrid">
-        <span data-lang="en">Open the archive: 17 certificates</span><span data-lang="ru">Открыть архив: 17 грамот и сертификатов</span>
-      </button>
+    <div class="arch" id="archive">
+      <button type="button" class="btn btn-line" id="atoggle" aria-expanded="false" aria-controls="agrid"></button>
       <div class="agrid" id="agrid" hidden></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="achievements" aria-labelledby="ach-title">
-  <div class="wrap">
-    <div class="ach-head">
-      <div>
-        <p class="scribble"><span data-lang="en">the full list</span><span data-lang="ru">полный список</span></p>
-        <h2 class="sec-title" id="ach-title"><span data-lang="en">All achievements</span><span data-lang="ru">Все достижения</span></h2>
-      </div>
-      <ul class="tally" id="tally" aria-label="Summary"></ul>
-    </div>
-    <div class="achf" id="achf" role="group" data-aria-en="Filter by category" data-aria-ru="Фильтр по категориям"></div>
-    <ol class="achl" id="achl"></ol>
-  </div>
-</section>
-
-<section class="section" id="process" aria-labelledby="proc-title">
+<section class="sec" id="achievements" aria-labelledby="ach-title">
   <div class="wrap">
     <header class="sec-head">
-      <p class="scribble pre"><span data-lang="en">how I work</span><span data-lang="ru">как я работаю</span></p>
-      <h2 class="sec-title" id="proc-title"><span data-lang="en">From idea to demo</span><span data-lang="ru">От идеи до демо</span></h2>
-    </header>
-    <ol class="steps">
-      <li class="step"><p class="no">01</p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
-        <h3><span data-lang="en">Problem</span><span data-lang="ru">Задача</span></h3><p><span data-lang="en">What exactly do we predict, and how will we know it works?</span><span data-lang="ru">Что именно предсказываем и как поймём, что это работает?</span></p></li>
-      <li class="step"><p class="no">02</p><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-        <h3><span data-lang="en">Data</span><span data-lang="ru">Данные</span></h3><p><span data-lang="en">Find or collect the data, clean it, split into train, val and test.</span><span data-lang="ru">Найти или собрать данные, почистить, разделить на train, val и test.</span></p></li>
-      <li class="step"><p class="no">03</p><svg viewBox="0 0 24 24"><path d="M4 20h16M5 16l4-5 4 3 6-8"/></svg>
-        <h3><span data-lang="en">Baseline</span><span data-lang="ru">Бейзлайн</span></h3><p><span data-lang="en">A simple model first, so every improvement has a number.</span><span data-lang="ru">Сначала простая модель, чтобы у каждого улучшения была цифра.</span></p></li>
-      <li class="step"><p class="no">04</p><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
-        <h3><span data-lang="en">Train</span><span data-lang="ru">Обучение</span></h3><p><span data-lang="en">Fine-tune, read the errors, fix the data, repeat.</span><span data-lang="ru">Дообучаю, разбираю ошибки, чиню данные, повторяю.</span></p></li>
-      <li class="step"><p class="no">05</p><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg>
-        <h3><span data-lang="en">Demo</span><span data-lang="ru">Демо</span></h3><p><span data-lang="en">Wrap the model in Gradio or a web app people can try.</span><span data-lang="ru">Заворачиваю модель в Gradio или веб-приложение, которое можно попробовать.</span></p></li>
-      <li class="step"><p class="no">06</p><svg viewBox="0 0 24 24"><path d="M21.5 2.5L10.5 13.5M21.5 2.5l-7 19-4-8-8-4z"/></svg>
-        <h3><span data-lang="en">Ship</span><span data-lang="ru">Запуск</span></h3><p><span data-lang="en">Deploy, collect feedback, start version two.</span><span data-lang="ru">Выкладываю, собираю отзывы, начинаю вторую версию.</span></p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="section" id="notes" aria-labelledby="notes-title">
-  <div class="wrap notes">
-    <form class="nform" id="nform">
-      <h2 class="sec-title" id="notes-title" style="font-size:32px"><span data-lang="en">Leave a note</span><span data-lang="ru">Оставьте записку</span></h2>
-      <p style="margin:8px 0 0;color:var(--ink2);font-size:15px"><span data-lang="en">Notes stay in this browser.</span><span data-lang="ru">Записки сохраняются в этом браузере.</span></p>
-      <label for="nname"><span data-lang="en">Name</span><span data-lang="ru">Имя</span></label>
-      <input class="field" id="nname" maxlength="30" autocomplete="name">
-      <label for="ntext"><span data-lang="en">Note</span><span data-lang="ru">Записка</span></label>
-      <textarea class="field" id="ntext" maxlength="80"></textarea>
-      <div class="nrow">
-        <button class="btn btn-peach" type="submit"><span data-lang="en">Stick it on the board</span><span data-lang="ru">Приклеить на доску</span></button>
-        <span class="ncount" id="ncount">0 / 80</span>
+      <div>
+        <h2 id="ach-title"><span data-lang="en">All achievements</span><span data-lang="ru">Все достижения</span></h2>
+        <p><span data-lang="en">Hackathons, robotics, olympiads and school awards since 2017.</span><span data-lang="ru">Хакатоны, робототехника, олимпиады и школьные награды с 2017 года.</span></p>
       </div>
-    </form>
-    <div class="board" id="board" role="list" data-aria-en="Notes on the board" data-aria-ru="Записки на доске"></div>
+      <ul class="tally" id="tally"></ul>
+    </header>
+    <div class="filters" id="achf" role="group" data-aria-en="Filter by category" data-aria-ru="Фильтр по категории" aria-label="Filter by category"></div>
+    <ul class="alist" id="achl"></ul>
   </div>
 </section>
 
-<section class="section" id="contact" aria-labelledby="contact-title">
+<section class="sec" id="about" aria-labelledby="about-title">
+  <div class="wrap about">
+    <div>
+      <h2 id="about-title" class="h2" style="margin-bottom:28px"><span data-lang="en">About</span><span data-lang="ru">Обо мне</span></h2>
+      <p class="txt"><span data-lang="en">I like taking an experiment out of the notebook and turning it into something people can use. Since school I've been competing in robotics, space olympiads and hackathons, and for years I've been teaching English.</span><span data-lang="ru">Люблю вытаскивать эксперимент из ноутбука и превращать его в то, чем можно пользоваться. Со школы участвую в соревнованиях по робототехнике, космосу и хакатонах, и уже не первый год преподаю английский.</span></p>
+      <dl class="kv">
+        <div><dt><span data-lang="en">Study</span><span data-lang="ru">Учёба</span></dt><dd><span data-lang="en">AI/ML Engineering, Qairu University, class of 2029</span><span data-lang="ru">AI/ML Engineering, Qairu University, выпуск 2029</span></dd></div>
+        <div><dt><span data-lang="en">School</span><span data-lang="ru">Школа</span></dt><dd><span data-lang="en">NIS Turkestan, class of 2026</span><span data-lang="ru">НИШ Туркестан, выпуск 2026</span></dd></div>
+        <div><dt><span data-lang="en">Based in</span><span data-lang="ru">Живу</span></dt><dd><span data-lang="en">Astana, Kazakhstan</span><span data-lang="ru">Астана, Казахстан</span></dd></div>
+        <div><dt><span data-lang="en">Languages</span><span data-lang="ru">Языки</span></dt><dd><span data-lang="en">English (IELTS 7.0), Russian, Kazakh</span><span data-lang="ru">английский (IELTS 7.0), русский, казахский</span></dd></div>
+        <div><dt><span data-lang="en">Teaching</span><span data-lang="ru">Преподаю</span></dt><dd><span data-lang="en">Years of teaching English</span><span data-lang="ru">Годы преподавания английского</span></dd></div>
+      </dl>
+    </div>
+    <figure class="grad">
+      <img src="img/grad.webp" width="900" height="777" loading="lazy" alt="NIS Turkestan graduates of 2026 holding the school banner">
+      <figcaption><span data-lang="en">Class of 2026, NIS Turkestan</span><span data-lang="ru">Выпуск 2026, НИШ Туркестан</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="contact-title">
   <div class="wrap contact">
     <div>
-      <h2 class="sec-title" id="contact-title"><span data-lang="en">Say hello</span><span data-lang="ru">Давайте на связи</span></h2>
-      <p style="margin-top:18px"><span data-lang="en">About a project, a hackathon or anything else. Telegram is the fastest way to reach me.</span><span data-lang="ru">Про проект, хакатон или что угодно ещё. Быстрее всего — в Telegram.</span></p>
-      <div class="clinks">
-        <a class="clink" href="https://t.me/haclker_777" target="_blank" rel="noopener">
-          <span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21.5 4.5L2.5 11.8l6.3 2.1 2.2 6.4 3.3-4.1 5 3.8z"/><path d="M8.8 13.9l8.9-6.4"/></svg></span>
-          <span><strong>Telegram</strong><span>@haclker_777</span></span></a>
-        <a class="clink" href="https://github.com/haclker7-gif" target="_blank" rel="noopener">
-          <span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span>
-          <span><strong>GitHub</strong><span>haclker7-gif</span></span></a>
-        <a class="clink" href="mailto:haclker7@gmail.com">
-          <span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
-          <span><strong>Email</strong><span>haclker7@gmail.com</span></span></a>
-      </div>
+      <h2 id="contact-title"><span data-lang="en">Get in touch</span><span data-lang="ru">Связаться со мной</span></h2>
+      <p><span data-lang="en">About a project, a hackathon or anything else. Telegram is the fastest way to reach me.</span><span data-lang="ru">Про проект, хакатон или что угодно ещё. Быстрее всего ответить в Telegram.</span></p>
     </div>
-    <form class="brief" id="brief" novalidate>
-      <h3><span data-lang="en">Write a message</span><span data-lang="ru">Составить сообщение</span></h3>
-      <p><span data-lang="en">Pick a topic and the message writes itself. Your name is optional.</span><span data-lang="ru">Выберите тему, и сообщение соберётся само. Имя по желанию.</span></p>
-      <fieldset><legend><span data-lang="en">It's about</span><span data-lang="ru">Тема</span></legend>
-        <div class="chips" data-group="about">
-          <button type="button" class="chip" data-v="project" aria-pressed="false"><span data-lang="en">A project</span><span data-lang="ru">Проект</span></button>
-          <button type="button" class="chip" data-v="hackathon" aria-pressed="false"><span data-lang="en">A hackathon</span><span data-lang="ru">Хакатон</span></button>
-          <button type="button" class="chip" data-v="collab" aria-pressed="false"><span data-lang="en">Working together</span><span data-lang="ru">Совместная работа</span></button>
-          <button type="button" class="chip" data-v="hi" aria-pressed="false"><span data-lang="en">Just saying hi</span><span data-lang="ru">Просто привет</span></button>
-          <button type="button" class="chip" data-v="other" aria-pressed="false"><span data-lang="en">Something else</span><span data-lang="ru">Другое</span></button>
-        </div>
-      </fieldset>
-      <fieldset><label class="lg" for="bname"><span data-lang="en">Your name</span><span data-lang="ru">Ваше имя</span></label>
-        <input class="field" id="bname" maxlength="60" autocomplete="name" data-ph-en="e.g. Aruzhan" data-ph-ru="например, Аружан">
-      </fieldset>
-      <fieldset><span class="lg"><span data-lang="en">Your message</span><span data-lang="ru">Ваше сообщение</span></span>
-        <div class="preview ph" id="bprev2"></div>
-      </fieldset>
-      <div class="bacts">
-        <button type="button" class="btn btn-ink" id="btg" disabled><span data-lang="en">Copy and open Telegram</span><span data-lang="ru">Скопировать и открыть Telegram</span></button>
-        <button type="button" class="btn btn-line" id="bmail" disabled><span data-lang="en">Send by email</span><span data-lang="ru">Отправить на почту</span></button>
-      </div>
-      <p class="bstatus" id="bstatus" role="status" aria-live="polite"></p>
-    </form>
+    <div class="clist">
+      <a href="https://t.me/haclker_777" target="_blank" rel="noopener"><span>Telegram</span><span>@haclker_777</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="https://github.com/haclker7-gif" target="_blank" rel="noopener"><span>GitHub</span><span>haclker7-gif</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="mailto:haclker7@gmail.com"><span>Email</span><span>haclker7@gmail.com</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
   </div>
 </section>
 </main>
 
-<footer class="foot">
+<footer>
   <div class="wrap">
-    <figure class="postcard" style="margin-left:auto;margin-right:auto">
-      <div class="pc-art">
-        <span class="city">Astana, KZ</span>
-        <svg viewBox="0 0 440 220" aria-hidden="true" fill="none" stroke="#ffb38c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="360" cy="56" r="16" stroke="#ffd7c2" opacity=".8"/>
-          <path d="M0 200h440" stroke="#ffd7c2" opacity=".5"/>
-          <path d="M18 200v-58h26v58M50 200v-82h30v82M86 200v-46h22v46" opacity=".75"/>
-          <path d="M120 200c14-36 30-66 54-86 24 20 40 50 54 86" />
-          <path d="M174 114v-10"/>
-          <path d="M248 200v-92M256 200v-92M252 108l-12-14M252 108l12-14M240 94c0-9 5-16 12-16s12 7 12 16"/>
-          <circle cx="252" cy="70" r="13" fill="#ffb38c" stroke="#ffb38c"/>
-          <path d="M252 57v-10"/>
-          <path d="M290 200v-64h28v64M296 136v-14h16v14M326 200v-38h40v38M332 162c0-12 9-20 14-20s14 8 14 20" opacity=".85"/>
-          <path d="M378 200v-70h22v70M406 200v-52h26v52" opacity=".75"/>
-        </svg>
-      </div>
-      <figcaption class="pc-text">
-        <span class="stamp" aria-hidden="true"><span>KZ</span></span>
-        <p class="hi"><span data-lang="en">greetings from Astana</span><span data-lang="ru">привет из Астаны</span></p>
-        <p class="clk"><span data-lang="en">Astana</span><span data-lang="ru">Астана</span> <time id="clk">--:--</time></p>
-        <p id="pstatus"></p>
-        <p><span data-lang="en">Now: building AI Self-Control Guardian for iOS</span><span data-lang="ru">Сейчас: делаю AI Self-Control Guardian для iOS</span></p>
-        <p class="pc-to"><span data-lang="en">to: whoever is reading this</span><span data-lang="ru">кому: тому, кто это читает</span></p>
-      </figcaption>
-    </figure>
-    <div class="fbar">
-      <span>© 2026 <span data-lang="en">Bilal Yuldashov</span><span data-lang="ru">Билал Юлдашов</span></span>
-      <nav data-aria-en="Contacts" data-aria-ru="Контакты">
-        <a href="https://t.me/haclker_777" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://github.com/haclker7-gif" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:haclker7@gmail.com">Email</a>
-      </nav>
-      <a href="#home"><span data-lang="en">Back to top ↑</span><span data-lang="ru">Наверх ↑</span></a>
-    </div>
+    <span>© 2026 <span data-lang="en">Bilal Yuldashov</span><span data-lang="ru">Билал Юлдашов</span></span>
+    <a href="#top"><span data-lang="en">Back to top</span><span data-lang="ru">Наверх</span></a>
   </div>
 </footer>
 
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" data-aria-en="Certificate" data-aria-ru="Сертификат">
-  <button type="button" class="x" id="lbx" data-aria-en="Close" data-aria-ru="Закрыть">✕</button>
-  <button type="button" class="pv" id="lbp" data-aria-en="Previous certificate" data-aria-ru="Предыдущий">←</button>
-  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
-  <button type="button" class="nx" id="lbn" data-aria-en="Next certificate" data-aria-ru="Следующий">→</button>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" data-aria-en="Certificate" data-aria-ru="Грамота" aria-label="Certificate">
+  <button type="button" class="x" id="lbx" data-aria-en="Close" data-aria-ru="Закрыть" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button type="button" class="pv" id="lbp" data-aria-en="Previous" data-aria-ru="Назад" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure><img id="lbimg" src="data:," alt=""><figcaption id="lbcap"></figcaption></figure>
+  <button type="button" class="nx" id="lbn" data-aria-en="Next" data-aria-ru="Вперёд" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
 </div>
 
 <script>
 (function(){
 'use strict';
 var IMG={award:'img/award.webp',iwd:'img/iwd.webp',c01:'img/c01.webp',c02:'img/c02.webp',c03:'img/c03.webp',c04:'img/c04.webp',c05:'img/c05.webp',c07:'img/c07.webp',c08:'img/c08.webp',c09:'img/c09.webp',c10:'img/c10.webp',c11:'img/c11.webp',c12:'img/c12.webp',c13:'img/c13.webp',c14:'img/c14.webp',c15:'img/c15.webp',c16:'img/c16.webp',c17:'img/c17.webp',c18:'img/c18.webp'};
-var TG='haclker_777', MAIL='haclker7@gmail.com';
 var TH=function(id){return 'img/t/'+id+'.webp'};
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var store={get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var L=function(en,ru){return '<span data-lang="en">'+en+'</span><span data-lang="ru">'+ru+'</span>'};
-var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var fine=window.matchMedia&&matchMedia('(pointer: fine)').matches;
-if(fine)document.documentElement.classList.add('can-drag');
-
+var reduced=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+var root=document.documentElement;
 var T={
-  en:{night:'Night',dawn:'Dawn',tidy:'Desk tidied',saved:'Layout saved on this device',sOn:'Sound on',sOff:'Sound off',lampOn:'Desk lamp: on',lampOff:'Desk lamp: off',cover:'Cover',pages:'Pages',page:'Page',of:'of',open:'Open the archive: 17 certificates',close:'Close the archive',pick:'Pick a topic to start.',copied:'Copied. Paste it into the Telegram chat.',copyFail:'Could not copy automatically. Select the text above and copy it.',empty:'No notes yet. Be the first.',noteAdded:'Note stuck on the board',del:'Remove note',subj:'Hello from your portfolio',tap:'tap to open',tapc:'tap the certificate to open',infer:'> "Let\'s build something together." (confidence 0.99)'},
-  ru:{night:'Ночь',dawn:'Рассвет',tidy:'Стол прибран',saved:'Расположение сохранено на этом устройстве',sOn:'Звук включён',sOff:'Звук выключен',lampOn:'Настольная лампа: включена',lampOff:'Настольная лампа: выключена',cover:'Обложка',pages:'Страницы',page:'Страница',of:'из',open:'Открыть архив: 17 грамот и сертификатов',close:'Закрыть архив',pick:'Выберите тему, чтобы начать.',copied:'Скопировано. Вставьте в чат Telegram.',copyFail:'Не получилось скопировать автоматически. Выделите текст выше и скопируйте.',empty:'Пока пусто. Будьте первым.',noteAdded:'Записка приклеена',del:'Удалить записку',subj:'Сообщение с портфолио',tap:'нажми, чтобы открыть',tapc:'нажми на грамоту, чтобы открыть',infer:'> «Давайте сделаем что-нибудь вместе.» (confidence 0.99)'}
+  en:{cover:'Cover',page:'Page',pages:'Pages',of:'of',open:'Show all 17 certificates',close:'Hide the certificates',toLight:'Switch to light theme',toDark:'Switch to dark theme'},
+  ru:{cover:'Обложка',page:'Страница',pages:'Страницы',of:'из',open:'Показать все 17 грамот',close:'Скрыть грамоты',toLight:'Включить светлую тему',toDark:'Включить тёмную тему'}
 };
-var lang='en';
+var lang=root.classList.contains('lang-ru')?'ru':'en';
 function tr(k){return T[lang][k]}
 
-/* toast */
-var toastEl=$('#toast'),toastT;
-function toast(m){toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show')},2200)}
-
-/* sound */
-var soundOn=store.get('bilal-sound',false),actx=null;
-function ac(){if(!actx){var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;actx=new C()}return actx}
-function blip(f,d){if(!soundOn)return;var a=ac();if(!a)return;var o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f||660;g.gain.setValueAtTime(.0001,a.currentTime);g.gain.exponentialRampToValueAtTime(.12,a.currentTime+.01);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+(d||.12));o.connect(g).connect(a.destination);o.start();o.stop(a.currentTime+(d||.12)+.02)}
-function rustle(){if(!soundOn)return;var a=ac();if(!a)return;var n=a.sampleRate*.28,b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(var i=0;i<n;i++){d[i]=(Math.random()*2-1)*Math.pow(1-i/n,2)}var s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();f.type='bandpass';f.frequency.value=2400;g.gain.value=.25;s.buffer=b;s.connect(f).connect(g).connect(a.destination);s.start()}
-function paintSound(){var b=$('#t-sound');b.setAttribute('aria-pressed',soundOn?'true':'false');$('.w-on',b).style.display=soundOn?'':'none';$('.w-off',b).style.display=soundOn?'none':''}
-$('#t-sound').addEventListener('click',function(){soundOn=!soundOn;store.set('bilal-sound',soundOn);paintSound();if(soundOn){ac();blip(880)}toast(tr(soundOn?'sOn':'sOff'))});
+/* language */
+function setLang(l){
+  lang=l==='ru'?'ru':'en';root.lang=lang;root.classList.toggle('lang-ru',lang==='ru');
+  $$('[data-setlang]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-setlang')===lang?'true':'false')});
+  $$('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',el.getAttribute('data-aria-'+lang))});
+  store.set('bilal-lang',lang);
+  paintThemeBtn();paintArchiveBtn();bookStatus();
+  if(!lb.hidden)paintLB();
+}
+$$('[data-setlang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-setlang'))})});
 
 /* theme */
-var theme=store.get('bilal-theme','night');
-function setTheme(t){theme=t;document.documentElement.setAttribute('data-theme',t);store.set('bilal-theme',t);var m=$('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='night'?'#0c132c':'#f7e4d8');$('#t-theme .i-moon').style.display=t==='night'?'':'none';$('#t-theme .i-sun').style.display=t==='night'?'none':'';$('#t-theme-l').textContent=tr(t)}
-$('#t-theme').addEventListener('click',function(){setTheme(theme==='night'?'dawn':'night');blip(520)});
+function curTheme(){return root.getAttribute('data-theme')==='light'?'light':'dark'}
+function paintThemeBtn(){$('#themeBtn').setAttribute('aria-label',curTheme()==='dark'?tr('toLight'):tr('toDark'))}
+function setTheme(t){root.setAttribute('data-theme',t);store.set('bilal-theme2',t);var m=$('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0F1A2B':'#FFFFFF');paintThemeBtn();if(map)map.redraw()}
+$('#themeBtn').addEventListener('click',function(){setTheme(curTheme()==='dark'?'light':'dark')});
 
-/* language */
-function setLang(l){lang=l;document.body.classList.remove('lang-en','lang-ru');document.body.classList.add('lang-'+l);document.documentElement.setAttribute('lang',l);store.set('bilal-lang',l);
-  $$('[data-setlang]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-setlang')===l?'true':'false')});
-  $$('[data-aria-'+l+']').forEach(function(e){e.setAttribute('aria-label',e.getAttribute('data-aria-'+l))});
-  $$('[data-ph-'+l+']').forEach(function(e){e.setAttribute('placeholder',e.getAttribute('data-ph-'+l))});
-  $('#t-theme-l').textContent=tr(theme);
-  $('#lamp').setAttribute('aria-label',tr(lampOn?'lampOn':'lampOff'));
-  var at=$('#atoggle');if(at.getAttribute('aria-expanded')==='true')at.innerHTML=L(T.en.close,T.ru.close);
-  bookStatus();renderBrief();renderNotes();clockTick();
-  if($('#mout').textContent)$('#mout').textContent=tr('infer');
-}
-$$('[data-setlang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-setlang'));blip(700)})});
+/* Astana clock */
+function clock(){var d=new Date(Date.now()+5*3600000),h=d.getUTCHours(),m=d.getUTCMinutes();$('#clk').textContent=(h<10?'0':'')+h+':'+(m<10?'0':'')+m}
+clock();setInterval(clock,30000);
 
-/* ticker */
-function fillTick(id,items){var h='';for(var k=0;k<2;k++){items.forEach(function(t){h+='<span>'+t+'</span>'})}$(id).innerHTML=h}
-fillTick('#tick-en',['machine learning','computer vision','AI algorithms','robotics','hackathons','teaching English','Astana']);
-fillTick('#tick-ru',['машинное обучение','компьютерное зрение','алгоритмы ИИ','робототехника','хакатоны','преподаю английский','Астана']);
+/* hero map: A* on a street graph */
+var map=(function(){
+  var cv=$('#map');if(!cv||!cv.getContext)return null;
+  var ctx=cv.getContext('2d'),hero=$('.hero'),photo=$('.hero-photo .ph'),G=null,raf=0,t0=0,done=false,W=0,H=0,dpr=1;
+  function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function col(n){return getComputedStyle(root).getPropertyValue(n).trim()}
+  function build(){
+    var r=rng(20261220),s=W<700?42:50,cols=Math.ceil(W/s)+2,rows=Math.ceil(H/s)+2,N=[],E=[],i,c,y;
+    for(y=0;y<rows;y++)for(c=0;c<cols;c++)N.push({x:(c-.5)*s+(r()-.5)*s*.42,y:(y-.5)*s+(r()-.5)*s*.42,n:[],b:false});
+    function link(a,b){var dx=N[a].x-N[b].x,dy=N[a].y-N[b].y,d=Math.sqrt(dx*dx+dy*dy);N[a].n.push([b,d]);N[b].n.push([a,d]);E.push([a,b])}
+    for(y=0;y<rows;y++)for(c=0;c<cols;c++){i=y*cols+c;
+      if(c<cols-1&&r()<.86)link(i,i+1);
+      if(y<rows-1&&r()<.86)link(i,i+cols);
+      if(c<cols-1&&y<rows-1&&r()<.07)link(i,i+cols+1)}
+    var pr=null;
+    if(photo){var a=photo.getBoundingClientRect(),b=cv.getBoundingClientRect();pr={l:a.left-b.left-14,t:a.top-b.top-14,r:a.right-b.left+14,btm:a.bottom-b.top+14}}
+    N.forEach(function(p){if(pr&&p.x>pr.l&&p.x<pr.r&&p.y>pr.t&&p.y<pr.btm)p.b=true});
+    var wide=W>900;
+    function near(x,y){var best=-1,bd=1e18;N.forEach(function(p,k){if(p.b||!p.n.length)return;var d=(p.x-x)*(p.x-x)+(p.y-y)*(p.y-y);if(d<bd){bd=d;best=k}});return best}
+    var S=wide?near(W*.5,H*.9):near(W*.66,pr?pr.btm-6:H*.3),Gl=wide?near(W*.97,H*.08):near(W*.93,24);
+    /* A* */
+    var g={},f=[],came={},open=[S],inOpen={},closed={},order=[];g[S]=0;inOpen[S]=1;
+    function h(k){var dx=N[k].x-N[Gl].x,dy=N[k].y-N[Gl].y;return Math.sqrt(dx*dx+dy*dy)}
+    f[S]=h(S);var found=false,guard=0;
+    while(open.length&&guard++<20000){
+      var bi=0;for(i=1;i<open.length;i++)if(f[open[i]]<f[open[bi]])bi=i;
+      var cur=open.splice(bi,1)[0];delete inOpen[cur];
+      if(cur===Gl){found=true;break}
+      closed[cur]=1;order.push(cur);
+      N[cur].n.forEach(function(e){var nb=e[0];if(N[nb].b||closed[nb])return;var ng=g[cur]+e[1];if(g[nb]===undefined||ng<g[nb]){came[nb]=cur;g[nb]=ng;f[nb]=ng+h(nb);if(!inOpen[nb]){open.push(nb);inOpen[nb]=1}}})
+    }
+    var path=[];if(found){var k=Gl;while(k!==undefined){path.unshift(k);k=came[k]}}
+    var len=[0];for(i=1;i<path.length;i++){var p=N[path[i-1]],q=N[path[i]];len.push(len[i-1]+Math.hypot(q.x-p.x,q.y-p.y))}
+    return {N:N,E:E,order:order,path:path,len:len,S:S,Gl:Gl}
+  }
+  function size(){var rect=cv.getBoundingClientRect();dpr=Math.min(window.devicePixelRatio||1,2);W=Math.max(1,Math.round(rect.width));H=Math.max(1,Math.round(rect.height));cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+  function draw(kExp,pFrac){
+    var N=G.N,i,C={line:col('--map-line'),node:col('--map-node'),acc:col('--acc'),bg:col('--bg')};
+    ctx.clearRect(0,0,W,H);
+    ctx.lineWidth=1;ctx.strokeStyle=C.line;ctx.beginPath();
+    G.E.forEach(function(e){var a=N[e[0]],b=N[e[1]];ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y)});ctx.stroke();
+    ctx.fillStyle=C.node;
+    var n=Math.min(kExp,G.order.length);for(i=0;i<n;i++){var p=N[G.order[i]];ctx.fillRect(p.x-1.5,p.y-1.5,3,3)}
+    if(G.path.length>1&&pFrac>0){
+      var total=G.len[G.len.length-1],lim=total*pFrac;
+      ctx.strokeStyle=C.acc;ctx.lineWidth=2.25;ctx.lineJoin='round';ctx.lineCap='round';ctx.beginPath();
+      var s=N[G.path[0]];ctx.moveTo(s.x,s.y);
+      for(i=1;i<G.path.length;i++){var q=N[G.path[i]],pv=N[G.path[i-1]];
+        if(G.len[i]<=lim)ctx.lineTo(q.x,q.y);else{var t=(lim-G.len[i-1])/(G.len[i]-G.len[i-1]);ctx.lineTo(pv.x+(q.x-pv.x)*t,pv.y+(q.y-pv.y)*t);break}}
+      ctx.stroke()}
+    var A=N[G.S],B=N[G.Gl];
+    ctx.fillStyle=C.acc;ctx.beginPath();ctx.arc(A.x,A.y,4.5,0,7);ctx.fill();
+    ctx.strokeStyle=C.acc;ctx.lineWidth=2;ctx.beginPath();ctx.arc(B.x,B.y,7,0,7);ctx.stroke();
+    if(pFrac>=1){ctx.beginPath();ctx.arc(B.x,B.y,2.5,0,7);ctx.fill()}
+  }
+  function finish(){cancelAnimationFrame(raf);done=true;draw(1e9,1);cv.setAttribute('data-done','1')}
+  function step(ts){if(!t0)t0=ts;var e=ts-t0,D1=1500,D2=1000;
+    if(e<D1){draw(Math.floor(G.order.length*(e/D1)),0);raf=requestAnimationFrame(step)}
+    else if(e<D1+D2){var u=(e-D1)/D2;draw(1e9,1-Math.pow(1-u,3));raf=requestAnimationFrame(step)}
+    else finish()}
+  function start(){size();G=build();if(reduced||!window.requestAnimationFrame){finish();return}t0=0;raf=requestAnimationFrame(step)}
+  var rt=0,lastW=0;
+  function onResize(){clearTimeout(rt);rt=setTimeout(function(){var w=Math.round(cv.getBoundingClientRect().width);if(w===lastW&&G)return;lastW=w;cancelAnimationFrame(raf);size();G=build();finish()},160)}
+  window.addEventListener('resize',onResize);
+  if(document.readyState==='complete')start();else window.addEventListener('load',start);
+  return {redraw:function(){if(!G)return;if(done)draw(1e9,1)}};
+})();
 
-/* plov */
-(function(){var seed=7;function r(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}var g=$('#plov'),h='';
-  for(var i=0;i<150;i++){var a=r()*Math.PI*2,d=Math.sqrt(r())*62,x=100+Math.cos(a)*d,y=100+Math.sin(a)*d;h+='<ellipse cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="4.2" ry="1.8" transform="rotate('+(r()*180).toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')" fill="'+(r()>.3?'#f4e7c8':'#e9cf98')+'"/>'}
-  for(i=0;i<16;i++){a=r()*Math.PI*2;d=Math.sqrt(r())*52;x=100+Math.cos(a)*d;y=100+Math.sin(a)*d;h+='<rect x="'+(x-1.8).toFixed(1)+'" y="'+(y-9).toFixed(1)+'" width="3.6" height="18" rx="1.5" transform="rotate('+(r()*180).toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')" fill="#f0893b"/>'}
-  for(i=0;i<7;i++){a=r()*Math.PI*2;d=Math.sqrt(r())*34;x=100+Math.cos(a)*d;y=100+Math.sin(a)*d;h+='<rect x="'+(x-6).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" width="12" height="10" rx="3" fill="#8c4a2c" transform="rotate('+(r()*90).toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')"/>'}
-  for(i=0;i<8;i++){a=r()*Math.PI*2;d=Math.sqrt(r())*56;x=100+Math.cos(a)*d;y=100+Math.sin(a)*d;h+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.2" fill="#e2bd72"/>'}
-  g.innerHTML=h})();
-
-/* iso city */
-(function(){var svg=$('#isocity');if(!svg)return;var tw=66,th=33,ox=280,oy=96,NS='http://www.w3.org/2000/svg';
-  function p(x,y){return [ox+(x-y)*tw/2,oy+(x+y)*th/2]}
-  function poly(pts,fill,op){var e=document.createElementNS(NS,'polygon');e.setAttribute('points',pts.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' '));e.setAttribute('fill',fill);if(op)e.setAttribute('opacity',op);svg.appendChild(e)}
-  function up(q,h){return [q[0],q[1]-h]}
-  poly([p(0,0),p(6,0),p(6,6),p(0,6)],'#18234c');
-  for(var i=0;i<=6;i++){var a=p(i,0),b=p(i,6),c=p(0,i),d=p(6,i);[[a,b],[c,d]].forEach(function(s){var l=document.createElementNS(NS,'line');l.setAttribute('x1',s[0][0]);l.setAttribute('y1',s[0][1]);l.setAttribute('x2',s[1][0]);l.setAttribute('y2',s[1][1]);l.setAttribute('stroke','#27346a');l.setAttribute('stroke-width','1');svg.appendChild(l)})}
-  poly([p(2,3),p(3,3),p(3,5),p(2,5)],'#22407e','.8');
-  var B=[[1,1,54,['#ffb38c','#d98a66','#eaa07a'],'BFS'],[3,1,34,['#9dbcff','#6f8fd6','#86a7ef'],'A*'],[4,2,78,['#f39cb4','#c9718a','#de86a0'],'CSP'],[1,3,40,['#c6b7ff','#9886d8','#b1a1f0'],'Bayes'],[4,4,58,['#ffd7c2','#d4a891','#e9bfa8'],'MDP'],[2,5,24,['#9dbcff','#6f8fd6','#86a7ef'],'ML']];
-  B.sort(function(m,n){return (m[0]+m[1])-(n[0]+n[1])});
-  B.forEach(function(b){var x=b[0],y=b[1],h=b[2],c=b[3];
-    poly([p(x,y+1),p(x+1,y+1),up(p(x+1,y+1),h),up(p(x,y+1),h)],c[1]);
-    poly([p(x+1,y),p(x+1,y+1),up(p(x+1,y+1),h),up(p(x+1,y),h)],c[2]);
-    poly([up(p(x,y),h),up(p(x+1,y),h),up(p(x+1,y+1),h),up(p(x,y+1),h)],c[0]);
-    var t=up(p(x+.5,y+.5),h+12),e=document.createElementNS(NS,'text');e.setAttribute('x',t[0]);e.setAttribute('y',t[1]);e.setAttribute('text-anchor','middle');e.setAttribute('font-family','Unbounded,Arial');e.setAttribute('font-weight','700');e.setAttribute('font-size','12');e.setAttribute('fill','#f5ece2');e.textContent=b[4];svg.appendChild(e)});
-  var tx=document.createElementNS(NS,'text');tx.setAttribute('x','22');tx.setAttribute('y','40');tx.setAttribute('font-family','Unbounded,Arial');tx.setAttribute('font-weight','800');tx.setAttribute('font-size','22');tx.setAttribute('fill','#ffb38c');tx.textContent='QAI-QALA';svg.appendChild(tx);
-  var t2=document.createElementNS(NS,'text');t2.setAttribute('x','22');t2.setAttribute('y','62');t2.setAttribute('font-family','Onest,Arial');t2.setAttribute('font-size','13');t2.setAttribute('fill','#b9c1df');t2.textContent='learn a method, the city grows';svg.appendChild(t2)})();
-
-/* barber schedule */
-(function(){var g=$('#sgrid'),h='<div></div><div class="h">Arman</div><div class="h">Daulet</div><div class="h">Timur</div>';
-  var times=['10:00','11:00','12:00','13:00','14:00','15:00','16:00'];
-  times.forEach(function(t,i){h+='<div class="t" style="grid-row:'+(i+2)+';grid-column:1">'+t+'</div>';for(var c=2;c<=4;c++)h+='<div class="slot" style="grid-row:'+(i+2)+';grid-column:'+c+'"></div>'});
-  var A=[[2,2,2,'#ffb38c','Fade','Askar'],[3,2,1,'#9dbcff','Beard trim','Nurlan'],[4,3,2,'#f39cb4','Classic cut','Erlan'],[2,5,1,'#c6b7ff','Kids cut','Ali'],[3,5,2,'#ffb38c','Fade + beard','Dias'],[4,6,2,'#9dbcff','Buzz cut','Marat']];
-  A.forEach(function(a){h+='<div class="appt" style="grid-column:'+a[0]+';grid-row:'+a[1]+' / span '+a[2]+';background:'+a[3]+'">'+a[4]+'<small>'+a[5]+'</small></div>'});
-  g.innerHTML=h})();
-
-/* toolbox */
-(function(){var lid=$('#lid');var tags={};$$('.tags li').forEach(function(li){var t=li.textContent.trim();tags[t]=(tags[t]||0)+1});
-  var S=[['Python','#ffb38c','s-round'],['C','#9dbcff',''],['Go','#c6b7ff','s-round'],['SQL','#f39cb4','s-tag'],['TypeScript','#9dbcff','s-tag'],['React','#f6ede3','s-round'],['Next.js','#f6ede3','s-tag'],['PostgreSQL','#ffd7c2',''],['Prisma','#c6b7ff','s-tag'],['Streamlit','#f39cb4',''],['OpenCV','#f6ede3',''],['MediaPipe','#9dbcff','s-tag'],['Gradio','#ffd7c2','s-round'],['Swift','#ffb38c',''],['FastAPI','#f39cb4','s-round'],['A*','#9dbcff','s-round'],['Naive Bayes','#f6ede3',''],['MDP','#ffb38c','s-tag'],['Blender','#c6b7ff',''],['Git','#f39cb4','s-round']];
-  var seed=11;function r(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
-  S.forEach(function(s){var n=tags[s[0]]||0,el=document.createElement('div');el.className='sticker drag drag-any '+s[2];el.setAttribute('role','listitem');el.setAttribute('tabindex','0');el.dataset.id='tb-'+s[0];el.style.background=s[1];el.style.setProperty('--r',((r()*16)-8).toFixed(1)+'deg');el.innerHTML='<span>'+s[0]+'</span>'+(n>1?'<span class="n">×'+n+'</span>':'');lid.appendChild(el)})})();
-
-/* drag */
-var zTop=20,saved=store.get('bilal-desk',{});
-function setPos(el,dx,dy){el.dataset.dx=dx;el.dataset.dy=dy;el.style.setProperty('--dx',dx+'px');el.style.setProperty('--dy',dy+'px')}
-function makeDrag(el){var id=null,sx,sy,ox,oy,moved=false;
-  if(saved[el.dataset.id])setPos(el,saved[el.dataset.id][0],saved[el.dataset.id][1]);
-  el.addEventListener('pointerdown',function(e){if(e.button!==0)return;if(e.target.closest('a,button,input,textarea'))return;id=e.pointerId;try{el.setPointerCapture(id)}catch(_){}sx=e.clientX;sy=e.clientY;ox=+el.dataset.dx||0;oy=+el.dataset.dy||0;moved=false;el.classList.add('dragging');el.style.zIndex=++zTop;blip(440,.08)});
-  el.addEventListener('pointermove',function(e){if(e.pointerId!==id)return;var dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>3)moved=true;setPos(el,ox+dx,oy+dy)});
-  function end(e){if(e.pointerId!==id)return;id=null;el.classList.remove('dragging')}
-  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
-  el.addEventListener('keydown',function(e){var k=e.key,s=e.shiftKey?40:10,dx=+el.dataset.dx||0,dy=+el.dataset.dy||0;
-    if(k==='ArrowLeft')setPos(el,dx-s,dy);else if(k==='ArrowRight')setPos(el,dx+s,dy);else if(k==='ArrowUp')setPos(el,dx,dy-s);else if(k==='ArrowDown')setPos(el,dx,dy+s);else if(k==='Escape')setPos(el,0,0);else return;e.preventDefault()});
-}
-$$('.drag').forEach(function(el){if(fine||el.classList.contains('drag-any'))makeDrag(el)});
-$('#t-tidy').addEventListener('click',function(){$$('.drag').forEach(function(el){if(reduced){setPos(el,0,0);return}el.style.transition='transform .5s cubic-bezier(.3,1.4,.5,1)';setPos(el,0,0);setTimeout(function(){el.style.transition=''},520)});saved={};store.set('bilal-desk',{});blip(520);toast(tr('tidy'))});
-$('#t-save').addEventListener('click',function(){var o={};$$('.drag').forEach(function(el){var dx=+el.dataset.dx||0,dy=+el.dataset.dy||0;if(dx||dy)o[el.dataset.id]=[dx,dy]});saved=o;store.set('bilal-desk',o);blip(990);toast(tr('saved'))});
-
-/* lamp */
-var hero=$('.hero'),lampOn=store.get('bilal-lamp',true);
-var home={x:900,y:120},cur={x:900,y:120},tgt={x:900,y:120},raf=null;
-function lampHome(){var b=$('#lamp .bulb');if(!b||!b.getBoundingClientRect().width){home={x:hero.clientWidth*.75,y:60};return}var hr=hero.getBoundingClientRect(),br=b.getBoundingClientRect();home={x:br.left-hr.left+br.width/2,y:br.top-hr.top+br.height/2+30}}
-function paintGlow(){hero.style.setProperty('--lx',cur.x.toFixed(0)+'px');hero.style.setProperty('--ly',cur.y.toFixed(0)+'px')}
-function step(){cur.x+=(tgt.x-cur.x)*.12;cur.y+=(tgt.y-cur.y)*.12;paintGlow();if(Math.abs(tgt.x-cur.x)+Math.abs(tgt.y-cur.y)>.5)raf=requestAnimationFrame(step);else raf=null}
-function aim(x,y){tgt.x=x;tgt.y=y;if(reduced){cur.x=x;cur.y=y;paintGlow();return}if(!raf)raf=requestAnimationFrame(step)}
-function resetLamp(){lampHome();cur.x=tgt.x=home.x;cur.y=tgt.y=home.y;paintGlow()}
-if(fine){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();aim(e.clientX-r.left,e.clientY-r.top)});hero.addEventListener('pointerleave',function(){lampHome();aim(home.x,home.y)})}
-function paintLamp(){hero.classList.toggle('lamp-off',!lampOn);$('#lamp').setAttribute('aria-pressed',lampOn?'true':'false');$('#lamp').setAttribute('aria-label',tr(lampOn?'lampOn':'lampOff'))}
-$('#lamp').addEventListener('click',function(){lampOn=!lampOn;store.set('bilal-lamp',lampOn);paintLamp();blip(lampOn?760:380)});
-window.addEventListener('resize',function(){if(!raf)resetLamp()});
-
-/* model card */
-$('#infer').addEventListener('click',function(){var o=$('#mout'),s=tr('infer'),i=0;o.textContent='';blip(600);if(reduced){o.textContent=s;return}(function type(){o.textContent=s.slice(0,++i);if(i<s.length)setTimeout(type,22)})()});
-
-/* certificates */
+/* certificates archive */
 var CERTS=[
  ['c01','2025',['IWD2025 Global Techathon','IWD2025 Global Techathon'],['1st place, Teens in AI, team Bitcoins','1 место, Teens in AI, команда Bitcoins']],
  ['c02','',['EnvisionKZ hackathon','Хакатон EnvisionKZ'],['1st place, online republican hackathon','1 место, республиканский онлайн-хакатон']],
@@ -1195,14 +796,24 @@ var CERTS=[
  ['c12','',['Hour of Code','Hour of Code'],['Certificate of completion, code.org','Сертификат о прохождении, code.org']]
 ];
 function certIndex(id){for(var i=0;i<CERTS.length;i++)if(CERTS[i][0]===id)return i;return 0}
-var agrid=$('#agrid');
+var agrid=$('#agrid'),atog=$('#atoggle');
 agrid.innerHTML=CERTS.map(function(c,i){return '<button type="button" class="thumb" data-ci="'+i+'"><img src="'+TH(c[0])+'" alt="" loading="lazy" decoding="async" width="360" height="260"><b>'+L(c[2][0],c[2][1])+'</b><span>'+L(c[3][0],c[3][1])+(c[1]?', '+c[1]:'')+'</span></button>'}).join('');
-agrid.addEventListener('click',function(e){var b=e.target.closest('.thumb');if(b)openLB(+b.dataset.ci)});
-$('#atoggle').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',o?'false':'true');agrid.hidden=o;this.innerHTML=o?L(T.en.open,T.ru.open):L(T.en.close,T.ru.close);blip(o?500:640)});
-function openArchive(){var at=$('#atoggle');if(at.getAttribute('aria-expanded')!=='true')at.click();setTimeout(function(){at.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})},60)}
+agrid.addEventListener('click',function(e){var b=e.target.closest('.thumb');if(b)openLB(+b.getAttribute('data-ci'))});
+function paintArchiveBtn(){atog.textContent=atog.getAttribute('aria-expanded')==='true'?tr('close'):tr('open')}
+atog.addEventListener('click',function(){var o=atog.getAttribute('aria-expanded')==='true';atog.setAttribute('aria-expanded',o?'false':'true');agrid.hidden=o;paintArchiveBtn()});
+function openArchive(){if(atog.getAttribute('aria-expanded')!=='true')atog.click();setTimeout(function(){atog.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})},60)}
 
+/* lightbox */
+var lb=$('#lb'),lbi=0,lastFocus=null;
+function paintLB(){var c=CERTS[lbi];$('#lbimg').src=IMG[c[0]];$('#lbimg').alt=c[2][lang==='en'?0:1];$('#lbcap').innerHTML='<b>'+L(c[2][0],c[2][1])+'</b><small>'+L(c[3][0],c[3][1])+(c[1]?', '+c[1]:'')+'</small>'}
+function openLB(i){lbi=i;paintLB();lastFocus=document.activeElement;lb.hidden=false;document.body.style.overflow='hidden';$('#lbx').focus()}
+function closeLB(){lb.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+function moveLB(d){lbi=(lbi+d+CERTS.length)%CERTS.length;paintLB()}
+$('#lbx').addEventListener('click',closeLB);$('#lbp').addEventListener('click',function(){moveLB(-1)});$('#lbn').addEventListener('click',function(){moveLB(1)});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLB()});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLB();else if(e.key==='ArrowLeft')moveLB(-1);else if(e.key==='ArrowRight')moveLB(1);else if(e.key==='Tab'){var f=[$('#lbx'),$('#lbp'),$('#lbn')],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
 
-/* achievements list */
+/* achievements */
 var ACH=[
  ['hack','2025',['IWD2025 Global Techathon','IWD2025 Global Techathon'],['Teens in AI, Turkestan hub','Teens in AI, хаб Туркестан'],['international','международный'],'1',['1st place','1 место'],'c01'],
  ['hack','',['EnvisionKZ hackathon','Хакатон EnvisionKZ'],['online','онлайн'],['republican','республиканский'],'1',['1st place','1 место'],'c02'],
@@ -1223,119 +834,72 @@ var ACH=[
  ['school','2022–2023',['NIS letter of thanks','Благодарственное письмо НИШ'],['for olympiad results','за успехи на олимпиадах'],['school','школьный'],'c',['award','награда'],'c14'],
  ['school','',['Hour of Code','Hour of Code'],['code.org','code.org'],null,'c',['completed','пройден'],'c12']
 ];
-var CATS=[['all','All','Все'],['hack','Hackathons','Хакатоны'],['robo','Robotics','Робототехника'],['olymp','Olympiads','Олимпиады'],['school','NIS & school','НИШ и школа']];
-var DOC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>';
+var CATS=[['all','All','Все'],['hack','Hackathons','Хакатоны'],['robo','Robotics','Робототехника'],['olymp','Olympiads','Олимпиады'],['school','NIS and school','НИШ и школа']];
+var DOC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>';
 (function(){
   var cnt={1:0,2:0,3:0,f:0};ACH.forEach(function(a){if(cnt[a[5]]!==undefined)cnt[a[5]]++});
-  $('#tally').innerHTML=[['t1',cnt[1],'first places','первых мест'],['t2',cnt[2],'second places','вторых мест'],['t3',cnt[3],'third places','третьих мест'],['tf',cnt.f,'finals','финалов']].map(function(t){return '<li class="'+t[0]+'"><b>'+t[1]+'</b><span>'+L(t[2],t[3])+'</span></li>'}).join('');
-  $('#achl').innerHTML=ACH.map(function(a){return '<li class="arow" data-cat="'+a[0]+'"><span class="ay'+(a[1]?'':' none')+'">'+(a[1]||'—')+'</span><div><p class="at">'+L(a[2][0],a[2][1])+'</p><p class="am">'+L(a[3][0],a[3][1])+(a[4]?' <em>'+L('— '+a[4][0],'— '+a[4][1])+'</em>':'')+'</p></div><span class="rb r'+a[5]+'">'+L(a[6][0],a[6][1])+'</span>'+(a[7]?'<button type="button" class="acert" data-cert="'+a[7]+'" data-aria-en="Open certificate" data-aria-ru="Открыть грамоту" aria-label="Open certificate">'+DOC+'</button>':'<span></span>')+'</li>'}).join('');
+  $('#tally').innerHTML=[[cnt[1],'first places','первых мест'],[cnt[2],'second places','вторых мест'],[cnt[3],'third places','третьих мест'],[cnt.f,'finals','финалов']].map(function(t){return '<li><b>'+t[0]+'</b><span>'+L(t[1],t[2])+'</span></li>'}).join('');
+  $('#achl').innerHTML=ACH.map(function(a){return '<li class="arow" data-cat="'+a[0]+'"><span class="ay">'+(a[1]||'—')+'</span><div class="tx"><p class="at">'+L(a[2][0],a[2][1])+'</p><p class="am">'+L(a[3][0],a[3][1])+(a[4]?', '+L(a[4][0],a[4][1]):'')+'</p></div><span class="rb r'+a[5]+'">'+L(a[6][0],a[6][1])+'</span>'+(a[7]?'<button type="button" class="acert ce" data-cert="'+a[7]+'" data-aria-en="Open certificate" data-aria-ru="Открыть грамоту" aria-label="Open certificate">'+DOC+'</button>':'<span class="ce"></span>')+'</li>'}).join('');
   var f=$('#achf');
   f.innerHTML=CATS.map(function(c,i){var n=c[0]==='all'?ACH.length:ACH.filter(function(a){return a[0]===c[0]}).length;return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(i===0)+'">'+L(c[1],c[2])+'<i>'+n+'</i></button>'}).join('');
-  f.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-f');$$('button',f).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});$$('.arow').forEach(function(r){r.hidden=!(k==='all'||r.getAttribute('data-cat')===k)});blip(600,.07)});
+  f.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-f');$$('button',f).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});$$('.arow').forEach(function(r){r.hidden=!(k==='all'||r.getAttribute('data-cat')===k)})});
   $('#achl').addEventListener('click',function(e){var b=e.target.closest('[data-cert]');if(b)openLB(certIndex(b.getAttribute('data-cert')))});
 })();
-/* lightbox */
-var lb=$('#lb'),lbi=0,lastFocus=null;
-function paintLB(){var c=CERTS[lbi];$('#lbimg').src=IMG[c[0]];$('#lbimg').alt=c[2][lang==='en'?0:1];$('#lbcap').innerHTML='<b>'+L(c[2][0],c[2][1])+'</b><small>'+L(c[3][0],c[3][1])+(c[1]?', '+c[1]:'')+'</small>'}
-function openLB(i){lbi=i;paintLB();lastFocus=document.activeElement;lb.hidden=false;document.body.style.overflow='hidden';$('#lbx').focus();rustle()}
-function closeLB(){lb.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
-function moveLB(d){lbi=(lbi+d+CERTS.length)%CERTS.length;paintLB();blip(560,.08)}
-$('#lbx').addEventListener('click',closeLB);$('#lbp').addEventListener('click',function(){moveLB(-1)});$('#lbn').addEventListener('click',function(){moveLB(1)});
-lb.addEventListener('click',function(e){if(e.target===lb)closeLB()});
-document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLB();else if(e.key==='ArrowLeft')moveLB(-1);else if(e.key==='ArrowRight')moveLB(1);else if(e.key==='Tab'){var f=[$('#lbx'),$('#lbp'),$('#lbn')],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
 
 /* notebook */
 var WINS=[
- {cert:'c01',photo:'iwd',pcap:['on stage, Turkestan','на сцене, Туркестан'],date:'2025',toc:['IWD2025 Techathon','IWD2025 Techathon'],short:['1st','1 место'],kind:['hackathon, international','хакатон, международный'],title:['IWD2025 Global Techathon','IWD2025 Global Techathon'],place:['1st place','1 место'],text:['Our team, Bitcoins, took first place at the Teens in AI techathon, Turkestan hub.','Наша команда Bitcoins заняла первое место на техатоне Teens in AI, хаб Туркестан.']},
- {cert:'c02',date:'EnvisionKZ',toc:['EnvisionKZ','EnvisionKZ'],short:['1st','1 место'],kind:['hackathon, republican','хакатон, республиканский'],title:['EnvisionKZ','EnvisionKZ'],place:['1st place','1 место'],text:['First place at EnvisionKZ, an online hackathon open to students from all over Kazakhstan.','Первое место на EnvisionKZ — республиканском онлайн-хакатоне для участников со всего Казахстана.']},
- {cert:'c17',date:'2022–2024',toc:['World Robot Olympiad','World Robot Olympiad'],short:['1st + top-10','1 место + топ-10'],kind:['robotics, organised by NIS','робототехника, организатор НИШ'],title:['World Robot Olympiad','World Robot Olympiad'],place:['1st regionally, national top-10','1 место в регионе, топ-10 страны'],text:['Regional winner from 2022 to 2024 and a national finalist among the top-10 Senior teams. RoboMission, team Turkestan RoboPrime.','Победитель регионального этапа в 2022–2024 и финалист национального, в топ-10 команд категории Senior. RoboMission, команда Turkestan RoboPrime.']},
- {cert:'c03',date:'2024',toc:['World Space Olympiad','World Space Olympiad'],short:['finalist','финалист'],kind:['olympiad, space','олимпиада, космос'],title:['World Space Olympiad','World Space Olympiad'],place:['Finalist','Финалист'],text:['Reached the republican final in Astana in the CanSat category: a satellite the size of a soda can.','Дошёл до республиканского финала в Астане в категории CanSat — спутник размером с банку газировки.']},
- {doodle:'trophy',date:'2022',cap:['Nauryz meetings, NIS','Наурызовские встречи, НИШ'],toc:['Battle of Titans','Битва титанов'],short:['2nd','2 место'],kind:['competition, NIS','соревнование, НИШ'],title:['Battle of Titans','«Битва титанов»'],place:['2nd place','2 место'],text:['Second place at the Republican Nauryz meetings 2022, organised by NIS.','Второе место на Республиканских Наурызовских встречах 2022, организатор НИШ.']},
- {doodle:'city',date:'2024',cap:['Astana IT University','Astana IT University'],toc:['Smart City 2024','Smart City 2024'],short:['finalist','финалист'],kind:['innovation contest','конкурс инноваций'],title:['Smart City 2024','Smart City 2024'],place:['Finalist','Финалист'],text:['Finalist of the republican Smart City innovation contest at Astana IT University.','Финалист республиканского конкурса инноваций Smart City в Astana IT University.']}
+ {cert:'c01',photo:'iwd',pcap:['On stage, Turkestan','На сцене, Туркестан'],date:'2025',toc:['IWD2025 Techathon','IWD2025 Techathon'],short:['1st','1 место'],kind:['Hackathon, international','Хакатон, международный'],title:['IWD2025 Global Techathon','IWD2025 Global Techathon'],place:['1st place','1 место'],text:['Our team, Bitcoins, took first place at the Teens in AI techathon, Turkestan hub.','Наша команда Bitcoins заняла первое место на техатоне Teens in AI, хаб Туркестан.']},
+ {cert:'c02',date:'EnvisionKZ',toc:['EnvisionKZ','EnvisionKZ'],short:['1st','1 место'],kind:['Hackathon, republican','Хакатон, республиканский'],title:['EnvisionKZ','EnvisionKZ'],place:['1st place','1 место'],text:['First place at EnvisionKZ, an online hackathon open to students from all over Kazakhstan.','Первое место на EnvisionKZ, республиканском онлайн-хакатоне для участников со всего Казахстана.']},
+ {cert:'c17',date:'2022–2024',toc:['World Robot Olympiad','World Robot Olympiad'],short:['1st, top-10','1 место, топ-10'],kind:['Robotics, organised by NIS','Робототехника, организатор НИШ'],title:['World Robot Olympiad','World Robot Olympiad'],place:['1st regionally, national top-10','1 место в регионе, топ-10 страны'],text:['Regional winner from 2022 to 2024 and a national finalist among the top-10 Senior teams. RoboMission, team Turkestan RoboPrime.','Победитель регионального этапа в 2022–2024 и финалист национального, в топ-10 команд категории Senior. RoboMission, команда Turkestan RoboPrime.']},
+ {cert:'c03',date:'2024',toc:['World Space Olympiad','World Space Olympiad'],short:['finalist','финалист'],kind:['Olympiad, space','Олимпиада, космос'],title:['World Space Olympiad','World Space Olympiad'],place:['Finalist','Финалист'],text:['Reached the republican final in Astana in the CanSat category: a satellite the size of a soda can.','Дошёл до республиканского финала в Астане в категории CanSat: спутник размером с банку газировки.']},
+ {big:['2nd','2'],date:'2022',cap:['Republican Nauryz meetings, NIS','Республиканские Наурызовские встречи, НИШ'],toc:['Battle of Titans','Битва титанов'],short:['2nd','2 место'],kind:['Competition, NIS','Соревнование, НИШ'],title:['Battle of Titans','«Битва титанов»'],place:['2nd place','2 место'],text:['Second place at the Republican Nauryz meetings 2022, organised by NIS.','Второе место на Республиканских Наурызовских встречах 2022, организатор НИШ.']},
+ {big:['Final','Финал'],date:'2024',cap:['Astana IT University','Astana IT University'],toc:['Smart City 2024','Smart City 2024'],short:['finalist','финалист'],kind:['Innovation contest','Конкурс инноваций'],title:['Smart City 2024','Smart City 2024'],place:['Finalist','Финалист'],text:['Finalist of the republican Smart City innovation contest at Astana IT University.','Финалист республиканского конкурса инноваций Smart City в Astana IT University.']}
 ];
-var DOODLES={
- trophy:'<svg viewBox="0 0 200 200"><ellipse class="hl" cx="100" cy="72" rx="44" ry="36"/><path d="M64 36h72v36a36 36 0 0 1-72 0z"/><path d="M64 48H46a20 20 0 0 0 22 30M136 48h18a20 20 0 0 1-22 30"/><path d="M100 108v28M84 136h32v26H84zM72 172h56"/><path d="M92 62l10-8v34"/><path d="M30 30l8 6M170 30l-8 6M24 92h10M166 92h10"/></svg>',
- city:'<svg viewBox="0 0 200 200"><rect class="hl" x="98" y="58" width="34" height="112"/><path d="M14 170h172"/><path d="M24 170v-56h30v56M60 170V90h30v80M98 170V58h34v112M138 170v-74h26v74M168 170v-40h18v40"/><path d="M115 58V40M106 40h18"/><path d="M68 102h6M80 102h4M68 118h6M80 118h4M106 74h6M118 74h6M106 92h6M118 92h6M106 110h6M118 110h6M144 108h6M144 124h6"/><path d="M150 46a14 14 0 0 1 20 0M144 38a24 24 0 0 1 32 0"/><circle cx="160" cy="52" r="2.5"/></svg>'
-};
-function pgCover(){return '<p class="cv-small">'+L('my notebook','мой блокнот')+'</p><h3 class="cv-title">'+L('Wins &amp; certificates','Победы и грамоты')+'</h3><p class="cv-sub">Turkestan → Astana<br>2017–2026</p><span class="cv-label">'+L('hackathons!','хакатоны!')+'</span><span class="cv-open">'+L('open me →','открой меня →')+'</span>'}
-function pgOwner(){return '<p class="pg-hand">'+L('This notebook belongs to','Этот блокнот принадлежит')+'</p><p class="pg-name">'+L('Bilal Yuldashov','Билал Юлдашов')+'</p><figure class="mini"><img src="'+IMG.award+'" alt="" width="540" height="720"><figcaption>'+L('award day','день награждения')+'</figcaption></figure><p class="pg-hand" style="font-size:22px;text-align:center">'+L('If found, please return to Astana','Нашедшего прошу вернуть в Астану')+'</p>'}
-function pgToc(){return '<h3 class="pg-title">'+L('Contents','Содержание')+'</h3><ul class="toc">'+WINS.map(function(w,i){return '<li><button type="button" data-goto="'+i+'"><span>'+L(w.toc[0],w.toc[1])+'</span><i></i><b>'+L(w.short[0],w.short[1])+'</b></button></li>'}).join('')+'</ul>'}
-function pgImg(w){if(w.cert&&w.photo)return '<p class="pg-date">'+w.date+'</p><div class="collage"><figure class="snap"><img src="'+IMG[w.photo]+'" alt="" width="480" height="640"><figcaption>'+L(w.pcap[0],w.pcap[1])+'</figcaption></figure><button type="button" class="cert cert-sm" data-cert="'+w.cert+'"><span class="tape" aria-hidden="true"></span><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button></div>';if(w.cert)return '<p class="pg-date">'+w.date+'</p><button type="button" class="cert" data-cert="'+w.cert+'"><span class="tape" aria-hidden="true"></span><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button><span class="cert-hint">'+L(T.en.tap,T.ru.tap)+'</span>';return '<p class="pg-date">'+w.date+'</p><div class="doodle" aria-hidden="true">'+DOODLES[w.doodle]+'</div><p class="pg-hand" style="text-align:center">'+L(w.cap[0],w.cap[1])+'</p>'}
-function pgText(w){return '<p class="pg-kicker">'+L(w.kind[0],w.kind[1])+'</p><h3 class="pg-title">'+L(w.title[0],w.title[1])+'</h3><p class="pg-place">'+L(w.place[0],w.place[1])+'</p><p class="pg-text">'+L(w.text[0],w.text[1])+'</p>'}
-function pgTbc(){return '<p class="pg-hand" style="font-size:34px">'+L('to be continued…','продолжение следует…')+'</p><p class="pg-text" style="margin-top:14px">'+L('More hackathons ahead. This notebook isn\'t full yet.','Впереди ещё хакатоны. Блокнот пока не заполнен.')+'</p><p class="pg-text" style="margin-top:14px">'+L('Robotics, olympiads and school awards from 2017 on are in the archive.','Робототехника, олимпиады и школьные награды с 2017 года — в архиве.')+'</p><button type="button" class="btn btn-ink" data-archive style="margin-top:24px">'+L('Open the archive','Открыть архив')+'</button>'}
-function pgCta(){return '<h3 class="pg-title" style="margin-top:20px">'+L('Say hello','Напишите мне')+'</h3><p class="pg-text">'+L('Want to talk about a project or a hackathon? I\'m on Telegram.','Хотите обсудить проект или хакатон? Я на связи в Telegram.')+'</p><a class="btn btn-ink" href="#contact" style="margin-top:24px">'+L('Write to me','Написать')+'</a>'}
-var PAGES=[pgCover,pgOwner,pgToc];
+function pgCover(){return '<div><h3 class="cv-t">'+L('Wins and<br>certificates','Победы<br>и грамоты')+'</h3><p class="cv-s">'+L('From Turkestan to Astana','Из Туркестана в Астану')+'</p></div><dl class="cv-n"><div><dt>6</dt><dd>'+L('main wins inside','главных побед внутри')+'</dd></div><div><dt>17</dt><dd>'+L('certificates in the archive','грамот в архиве')+'</dd></div></dl><p class="cv-y">2017–2026</p>'}
+function pgPhoto(){return '<p class="pg-d">'+L('Award day','День награждения')+'</p><div class="photo-pg"><img src="'+IMG.award+'" alt="" width="540" height="720"></div>'}
+function pgToc(){return '<h3 class="pg-t">'+L('Contents','Содержание')+'</h3><ul class="toc">'+WINS.map(function(w,i){return '<li><button type="button" data-goto="'+i+'"><span>'+L(w.toc[0],w.toc[1])+'</span><b>'+L(w.short[0],w.short[1])+'</b></button></li>'}).join('')+'</ul>'}
+function pgImg(w){
+  if(w.cert&&w.photo)return '<p class="pg-d">'+w.date+'</p><div class="pair"><figure><img src="'+IMG[w.photo]+'" alt="" width="480" height="640"></figure><button type="button" class="cert" data-cert="'+w.cert+'"><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button></div><p class="photo-cap">'+L(w.pcap[0],w.pcap[1])+'</p>';
+  if(w.cert)return '<p class="pg-d">'+w.date+'</p><button type="button" class="cert" data-cert="'+w.cert+'"><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button>';
+  return '<p class="pg-d">'+w.date+'</p><p class="big-res">'+L(w.big[0],w.big[1])+'</p><p class="big-cap">'+L(w.cap[0],w.cap[1])+'</p>'}
+function pgText(w){return '<p class="pg-k">'+L(w.kind[0],w.kind[1])+'</p><h3 class="pg-t">'+L(w.title[0],w.title[1])+'</h3><p class="pg-p">'+L(w.place[0],w.place[1])+'</p><p class="pg-x">'+L(w.text[0],w.text[1])+'</p>'}
+function pgEnd(){return '<h3 class="pg-t">'+L('More in the archive','Остальное в архиве')+'</h3><p class="pg-x">'+L('Robotics, olympiads and school awards since 2017: 17 certificates in total.','Робототехника, олимпиады и школьные награды с 2017 года: всего 17 грамот.')+'</p><button type="button" class="btn btn-line" data-archive style="margin-top:28px">'+L('Open the archive','Открыть архив')+'</button>'}
+function pgCta(){return '<h3 class="pg-t">'+L('Get in touch','Связаться')+'</h3><p class="pg-x">'+L('Want to talk about a project or a hackathon? I\'m on Telegram.','Хотите обсудить проект или хакатон? Я на связи в Telegram.')+'</p><a class="btn btn-acc" href="#contact" style="margin-top:28px">'+L('Contacts','Контакты')+'</a>'}
+var PAGES=[pgCover,pgPhoto,pgToc];
 WINS.forEach(function(w){PAGES.push(function(){return pgImg(w)});PAGES.push(function(){return pgText(w)})});
-PAGES.push(pgTbc);PAGES.push(pgCta);
-var NP=PAGES.length;
-var book=$('#book'),spread=$('#spread'),PL=$('#pl'),PR=$('#pr');
+PAGES.push(pgEnd);PAGES.push(pgCta);
+var NP=PAGES.length,book=$('#book'),spread=$('#spread'),PL=$('#pl'),PR=$('#pr');
 var mq=window.matchMedia('(max-width: 820px)'),single=mq.matches,bs=0,busy=false;
 function maxS(){return single?NP-1:Math.ceil((NP-1)/2)}
 function pagesOf(s){if(single)return [null,s];if(s===0)return [null,0];return [2*s-1,2*s<NP?2*s:null]}
 function pageEl(i,side){var d=document.createElement('div');if(i===null){d.className='page blank '+side;return d}d.className='page '+side+(i===0?' cover':'');d.innerHTML=PAGES[i]()+(i>0?'<span class="pno">'+i+'</span>':'');return d}
 function put(slot,el){slot.innerHTML='';slot.appendChild(el)}
 function render(){var p=pagesOf(bs);put(PL,pageEl(p[0],'l'));put(PR,pageEl(p[1],'r'));spread.classList.toggle('closed',!single&&bs===0);bookStatus()}
-function bookStatus(){var o=$('#bstat');if(!o)return;var p=pagesOf(bs),txt;if((single&&bs===0)||(!single&&bs===0))txt=tr('cover');else if(single)txt=tr('page')+' '+bs+' '+tr('of')+' '+(NP-1);else txt=tr('pages')+' '+p[0]+(p[1]!==null?'–'+p[1]:'')+' '+tr('of')+' '+(NP-1);o.textContent=txt;$('#bprev').disabled=bs===0;$('#bnext').disabled=bs===maxS()}
-function go(to){if(busy||to<0||to>maxS()||to===bs)return;var dir=to>bs?1:-1;rustle();
-  if(reduced||!PR.firstChild.animate){bs=to;render();return}
+function bookStatus(){var o=$('#bstat');if(!o||!PL)return;var p=pagesOf(bs),txt;if(bs===0)txt=tr('cover');else if(single)txt=tr('page')+' '+bs+' '+tr('of')+' '+(NP-1);else txt=tr('pages')+' '+p[0]+(p[1]!==null?'–'+p[1]:'')+' '+tr('of')+' '+(NP-1);o.textContent=txt;$('#bprev').disabled=bs===0;$('#bnext').disabled=bs===maxS()}
+function go(to){if(busy||to<0||to>maxS()||to===bs)return;var dir=to>bs?1:-1;
+  if(reduced||!PR.firstChild||!PR.firstChild.animate){bs=to;render();return}
   busy=true;
-  if(single){var c=PR.firstChild;c.style.transformOrigin='left center';c.animate([{transform:'rotateY(0deg)',opacity:1},{transform:'rotateY('+(dir>0?-80:80)+'deg)',opacity:.4}],{duration:240,easing:'ease-in'}).onfinish=function(){bs=to;render();var n=PR.firstChild;n.style.transformOrigin='left center';n.animate([{transform:'rotateY('+(dir>0?80:-80)+'deg)',opacity:.4},{transform:'rotateY(0deg)',opacity:1}],{duration:260,easing:'ease-out'}).onfinish=function(){busy=false}};return}
+  if(single){var c=PR.firstChild;c.style.transformOrigin='left center';c.animate([{transform:'rotateY(0deg)',opacity:1},{transform:'rotateY('+(dir>0?-80:80)+'deg)',opacity:.4}],{duration:220,easing:'ease-in'}).onfinish=function(){bs=to;render();var n=PR.firstChild;n.style.transformOrigin='left center';n.animate([{transform:'rotateY('+(dir>0?80:-80)+'deg)',opacity:.4},{transform:'rotateY(0deg)',opacity:1}],{duration:240,easing:'ease-out'}).onfinish=function(){busy=false}};return}
   var o=pagesOf(bs),n=pagesOf(to),fl=document.createElement('div'),fr=document.createElement('div'),bk=document.createElement('div');
   fl.className='flipper '+(dir>0?'fr':'fl');fr.className='face front';bk.className='face back';
   if(dir>0){fr.appendChild(pageEl(o[1],'r'));bk.appendChild(pageEl(n[0],'l'));put(PR,pageEl(n[1],'r'))}
   else{fr.appendChild(pageEl(o[0],'l'));bk.appendChild(pageEl(n[1],'r'));put(PL,pageEl(n[0],'l'))}
   fl.appendChild(fr);fl.appendChild(bk);spread.appendChild(fl);
   if(bs===0||to===0)spread.classList.toggle('closed',to===0);
-  fl.animate([{transform:'rotateY(0deg)'},{transform:'rotateY('+(dir>0?-180:180)+'deg)'}],{duration:760,easing:'cubic-bezier(.45,.05,.3,1)'}).onfinish=function(){bs=to;render();fl.remove();busy=false}}
+  fl.animate([{transform:'rotateY(0deg)'},{transform:'rotateY('+(dir>0?-180:180)+'deg)'}],{duration:700,easing:'cubic-bezier(.45,.05,.3,1)'}).onfinish=function(){bs=to;render();fl.remove();busy=false}}
 function goWin(i){var pg=3+2*i;go(single?pg:Math.floor((pg+1)/2))}
 $('#bprev').addEventListener('click',function(){go(bs-1)});
 $('#bnext').addEventListener('click',function(){go(bs+1)});
-spread.addEventListener('click',function(e){var t=e.target;var g=t.closest('[data-goto]');if(g){goWin(+g.getAttribute('data-goto'));return}var c=t.closest('[data-cert]');if(c){openLB(certIndex(c.getAttribute('data-cert')));return}if(t.closest('[data-archive]')){openArchive();return}if(t.closest('a,button'))return;var inL=PL.contains(t);go(inL?bs-1:bs+1)});
+spread.addEventListener('click',function(e){var t=e.target;var g=t.closest('[data-goto]');if(g){goWin(+g.getAttribute('data-goto'));return}var c=t.closest('[data-cert]');if(c){openLB(certIndex(c.getAttribute('data-cert')));return}if(t.closest('[data-archive]')){openArchive();return}if(t.closest('a,button'))return;go(PL.contains(t)?bs-1:bs+1)});
 book.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(bs+1);e.preventDefault()}else if(e.key==='ArrowLeft'){go(bs-1);e.preventDefault()}});
 var tsx=null,tsy=null;
 book.addEventListener('touchstart',function(e){tsx=e.touches[0].clientX;tsy=e.touches[0].clientY},{passive:true});
-book.addEventListener('touchend',function(e){if(tsx===null)return;var dx=e.changedTouches[0].clientX-tsx,dy=e.changedTouches[0].clientY-tsy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){go(dx<0?bs+1:bs-1)}tsx=null},{passive:true});
-function onMQ(){var was=single;single=mq.matches;book.classList.toggle('single',single);if(was===single)return;if(single){bs=bs===0?0:2*bs-1}else{bs=Math.floor((bs+1)/2)}render()}
+book.addEventListener('touchend',function(e){if(tsx===null)return;var dx=e.changedTouches[0].clientX-tsx,dy=e.changedTouches[0].clientY-tsy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)go(dx<0?bs+1:bs-1);tsx=null},{passive:true});
+function onMQ(){var was=single;single=mq.matches;book.classList.toggle('single',single);if(was===single)return;bs=single?(bs===0?0:2*bs-1):Math.floor((bs+1)/2);render()}
 if(mq.addEventListener)mq.addEventListener('change',onMQ);else if(mq.addListener)mq.addListener(onMQ);
 book.classList.toggle('single',single);
 
-/* notes */
-var notes=store.get('bilal-notes',[]),COLORS=['#ffc9ad','#f7b9ca','#bcd0ff','#f6ede3','#d8ccff'];
-function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function renderNotes(){var b=$('#board');if(!b)return;if(!notes.length){b.innerHTML='<p class="empty">'+esc(tr('empty'))+'</p>';return}
-  b.innerHTML=notes.map(function(n,i){return '<div class="note" role="listitem" style="background:'+n.c+';--r:'+n.r+'deg">'+esc(n.t)+'<small>'+(n.n?'— '+esc(n.n):'')+'</small><button type="button" class="nx" data-del="'+i+'" aria-label="'+esc(tr('del'))+'">×</button></div>'}).join('')}
-$('#board').addEventListener('click',function(e){var d=e.target.closest('[data-del]');if(!d)return;notes.splice(+d.getAttribute('data-del'),1);store.set('bilal-notes',notes);renderNotes();blip(330)});
-$('#ntext').addEventListener('input',function(){$('#ncount').textContent=this.value.length+' / 80'});
-$('#nform').addEventListener('submit',function(e){e.preventDefault();var t=$('#ntext').value.trim();if(!t){$('#ntext').focus();return}notes.unshift({t:t.slice(0,80),n:$('#nname').value.trim().slice(0,30),c:COLORS[Math.floor(Math.random()*COLORS.length)],r:(Math.random()*8-4).toFixed(1)});notes=notes.slice(0,24);store.set('bilal-notes',notes);$('#ntext').value='';$('#ncount').textContent='0 / 80';renderNotes();blip(880);toast(tr('noteAdded'))});
-
-/* brief */
-var B={about:null};
-var PH={en:{project:'a project',hackathon:'a hackathon',collab:'working together on something',other:'something else'},
-        ru:{project:'проект',hackathon:'хакатон',collab:'совместную работу',other:'кое-что другое'}};
-function msg(){if(!B.about)return '';var p=PH[lang],name=$('#bname').value.trim();
-  if(lang==='ru'){var hr='Здравствуйте, Билал! '+(name?'Меня зовут '+name+'. ':'');return B.about==='hi'?hr+'Просто хочу сказать привет, классный сайт.':hr+'Хочу обсудить '+p[B.about]+'.'}
-  var he='Hi Bilal! '+(name?'This is '+name+'. ':'');return B.about==='hi'?he+'Just saw your site and wanted to say hi.':he+'I\'d like to talk about '+p[B.about]+'.'}
-function renderBrief(){var pv=$('#bprev2');if(!pv)return;var m=msg();pv.textContent=m||tr('pick');pv.classList.toggle('ph',!m);$('#btg').disabled=!m;$('#bmail').disabled=!m}
-$$('#brief .chips').forEach(function(g){var k=g.getAttribute('data-group');g.addEventListener('click',function(e){var c=e.target.closest('.chip');if(!c)return;var v=c.getAttribute('data-v'),on=B[k]===v;B[k]=on?null:v;$$('.chip',g).forEach(function(x){x.setAttribute('aria-pressed',(!on&&x===c)?'true':'false')});blip(on?420:620,.07);$('#bstatus').textContent='';renderBrief()})});
-$('#bname').addEventListener('input',renderBrief);
-function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);return new Promise(function(res,rej){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?res():rej()}catch(err){rej(err)}a.remove()})}
-$('#btg').addEventListener('click',function(){var m=msg();if(!m)return;var w=window.open('https://t.me/'+TG,'_blank','noopener');copyText(m).then(function(){$('#bstatus').textContent=tr('copied')},function(){$('#bstatus').textContent=tr('copyFail')});if(!w)location.href='https://t.me/'+TG;blip(990)});
-$('#bmail').addEventListener('click',function(){var m=msg();if(!m)return;location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(tr('subj'))+'&body='+encodeURIComponent(m)});
-
-/* clock */
-function clockTick(){var d=new Date(Date.now()+5*3600000),h=d.getUTCHours(),mi=d.getUTCMinutes(),wd=d.getUTCDay(),we=wd===0||wd===6;
-  var c=$('#clk');if(!c)return;c.textContent=(h<10?'0':'')+h+':'+(mi<10?'0':'')+mi;
-  var s;if(h<6)s=L('asleep, back in the morning','сплю, вернусь утром');else if(h<9)s=we?L('slow morning','неспешное утро'):L('morning, walking to campus','утро, иду в универ');else if(h<18)s=we?L('working on projects','работаю над проектами'):L('at Qairu, probably in class','в Qairu, скорее всего на паре');else s=L('coding something','что-то кодю');
-  $('#pstatus').innerHTML=s}
-setInterval(clockTick,30000);
-
-/* init */
-var urlLang=(location.search.match(/[?&]lang=(en|ru)/)||[])[1];
-var nav=(navigator.language||'en').toLowerCase();
-var startLang=urlLang||store.get('bilal-lang',null)||(/^(ru|kk|uz|ky|be|uk)/.test(nav)?'ru':'en');
-setTheme(theme);paintSound();paintLamp();render();setLang(startLang);
-requestAnimationFrame(resetLamp);
-window.addEventListener('load',resetLamp);
+render();setLang(lang);
 })();
 </script>
 </body>
