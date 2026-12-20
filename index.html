@@ -429,6 +429,15 @@ html.lang-ru .trip [data-lang="en"],html:not(.lang-ru) .trip [data-lang="ru"]{di
 #achievements .tally{align-self:flex-end}
 .contact{margin-top:0}
 @media (prefers-reduced-motion:reduce){.cat,.hub-head{transition:none}.fade-in{animation:none}}
+/* notebook on phones: pages grow with their text, nothing is cut */
+.single .spread{height:auto}
+.single #pl{display:none}
+.single .slot{position:relative}
+.single .page{position:relative;inset:auto;min-height:540px;border-radius:12px;padding-bottom:58px}
+.single .page.cover{min-height:540px}
+@media (max-width:420px){.single .page{min-height:500px;padding:30px 22px 54px}.single .page.cover{min-height:500px}}
+@media (max-width:520px){.sgrid{grid-template-columns:44px repeat(3,minmax(0,1fr));grid-auto-rows:48px}.sgrid .bk{font-size:12.5px;padding:4px 7px}.sgrid .bk small{font-size:11.5px}.sgrid .t{line-height:48px}}
+@media (max-width:400px){.sgrid{grid-auto-rows:56px}.sgrid .t{line-height:56px}}
 </style>
 </head>
 <body>
