@@ -444,6 +444,13 @@ html.lang-ru .trip [data-lang="en"],html:not(.lang-ru) .trip [data-lang="ru"]{di
 .edu-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 @media (max-width:900px){.edu-ph{margin:-22px -22px 20px}}
 .who .facts{gap:28px}.who .facts div{min-width:0}
+
+/* notebook photos: always shown whole, never cropped */
+.photo-pg img{display:block;width:auto;max-width:100%;height:auto;max-height:440px;margin:0 auto;object-fit:contain;border-radius:8px;border:1px solid var(--line)}
+.single .photo-pg img{max-height:520px}
+.cert-sm{margin-top:22px}
+.cert-sm img{max-height:200px}
+.cert-sm{background:transparent;border:0;padding:0}.cert-sm img{background:transparent;width:100%;height:auto;border-radius:6px}
 </style>
 </head>
 <body>
@@ -1164,13 +1171,13 @@ var WINS=[
  {big:['Final','Финал'],date:'2024',cap:['Astana IT University','Astana IT University'],toc:['Smart City 2024','Smart City 2024'],short:['finalist','финалист'],kind:['Innovation contest','Конкурс инноваций'],title:['Smart City 2024','Smart City 2024'],place:['Finalist','Финалист'],text:['Finalist of the republican Smart City innovation contest at Astana IT University.','Финалист республиканского конкурса инноваций Smart City в Astana IT University.']}
 ];
 function pgCover(){return '<div><h3 class="cv-t">'+L('Wins and<br>certificates','Победы<br>и грамоты')+'</h3><p class="cv-s">'+L('From Turkestan to Astana','Из Туркестана в Астану')+'</p></div><dl class="cv-n"><div><dt>6</dt><dd>'+L('main wins inside','главных побед внутри')+'</dd></div><div><dt>17</dt><dd>'+L('certificates in the archive','грамот в архиве')+'</dd></div></dl><p class="cv-y">2017–2026</p>'}
-function pgPhoto(){return '<p class="pg-d">'+L('Award day','День награждения')+'</p><div class="photo-pg"><img src="'+IMG.award+'" alt="" width="540" height="720"></div>'}
+function pgPhoto(){return '<p class="pg-d">'+L('Award day','День награждения')+'</p><div class="photo-pg"><img src="'+IMG.award+'" alt="" width="900" height="1592"></div>'}
 function pgToc(){return '<h3 class="pg-t">'+L('Contents','Содержание')+'</h3><ul class="toc">'+WINS.map(function(w,i){return '<li><button type="button" data-goto="'+i+'"><span>'+L(w.toc[0],w.toc[1])+'</span><b>'+L(w.short[0],w.short[1])+'</b></button></li>'}).join('')+'</ul>'}
 function pgImg(w){
-  if(w.cert&&w.photo)return '<p class="pg-d">'+w.date+'</p><div class="pair"><figure><img src="'+IMG[w.photo]+'" alt="" width="480" height="640"></figure><button type="button" class="cert" data-cert="'+w.cert+'"><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button></div><p class="photo-cap">'+L(w.pcap[0],w.pcap[1])+'</p>';
+  if(w.cert&&w.photo)return '<p class="pg-d">'+w.date+'</p><div class="photo-pg"><img src="'+IMG[w.photo]+'" alt="" width="1000" height="944"></div><p class="photo-cap">'+L(w.pcap[0],w.pcap[1])+'</p>';
   if(w.cert)return '<p class="pg-d">'+w.date+'</p><button type="button" class="cert" data-cert="'+w.cert+'"><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button>';
   return '<p class="pg-d">'+w.date+'</p><p class="big-res">'+L(w.big[0],w.big[1])+'</p><p class="big-cap">'+L(w.cap[0],w.cap[1])+'</p>'}
-function pgText(w){return '<p class="pg-k">'+L(w.kind[0],w.kind[1])+'</p><h3 class="pg-t">'+L(w.title[0],w.title[1])+'</h3><p class="pg-p">'+L(w.place[0],w.place[1])+'</p><p class="pg-x">'+L(w.text[0],w.text[1])+'</p>'}
+function pgText(w){return '<p class="pg-k">'+L(w.kind[0],w.kind[1])+'</p><h3 class="pg-t">'+L(w.title[0],w.title[1])+'</h3><p class="pg-p">'+L(w.place[0],w.place[1])+'</p><p class="pg-x">'+L(w.text[0],w.text[1])+'</p>'+(w.cert&&w.photo?'<button type="button" class="cert cert-sm" data-cert="'+w.cert+'"><img src="'+IMG[w.cert]+'" alt="'+w.title[0]+'"></button>':'')}
 function pgEnd(){return '<h3 class="pg-t">'+L('More in the archive','Остальное в архиве')+'</h3><p class="pg-x">'+L('Robotics, olympiads and school awards since 2017: 17 certificates in total.','Робототехника, олимпиады и школьные награды с 2017 года: всего 17 грамот.')+'</p><button type="button" class="btn btn-line" data-archive style="margin-top:28px">'+L('Open the archive','Открыть архив')+'</button>'}
 function pgCta(){return '<h3 class="pg-t">'+L('Get in touch','Связаться')+'</h3><p class="pg-x">'+L('Want to talk about a project or a hackathon? I\'m on Telegram.','Хотите обсудить проект или хакатон? Я на связи в Telegram.')+'</p><a class="btn btn-acc" href="#contact" style="margin-top:28px">'+L('Contacts','Контакты')+'</a>'}
 var PAGES=[pgCover,pgPhoto,pgToc];
