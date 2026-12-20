@@ -392,12 +392,12 @@ html[data-theme="light"]{--card:rgba(255,255,255,.92)}
 @keyframes fin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .panes .proj{border-top:0;padding:0}
 /* who */
-.who{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:64px;align-items:start}
-.who-ph .ph{aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
-.who-ph img{width:100%;height:100%;object-fit:cover}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:start}
+.who-ph{position:sticky;top:24px}.who-ph .ph{border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
+.who-ph img{width:100%;height:auto;display:block}
 .who-ph figcaption{margin-top:12px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:12px}
 .who .kv{margin-top:36px}
-@media (max-width:900px){.who{grid-template-columns:1fr;gap:28px}.who-ph{max-width:220px}}
+@media (max-width:900px){.who{grid-template-columns:1fr;gap:28px}.who-ph{position:static;order:-1}}
 /* from */
 .from{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;margin-top:36px}
 .trip{width:100%;max-width:520px;height:auto;display:block}
@@ -443,6 +443,7 @@ html.lang-ru .trip [data-lang="en"],html:not(.lang-ru) .trip [data-lang="ru"]{di
 .edu-ph{margin:-28px -28px 24px;border-bottom:1px solid var(--line);background:var(--bg3)}
 .edu-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 @media (max-width:900px){.edu-ph{margin:-22px -22px 20px}}
+.who .facts{gap:28px}.who .facts div{min-width:0}
 </style>
 </head>
 <body>
@@ -500,7 +501,7 @@ html.lang-ru .trip [data-lang="en"],html:not(.lang-ru) .trip [data-lang="ru"]{di
 <section class="panel" id="who" aria-labelledby="who-title" tabindex="-1">
   <div class="wrap panel-in">
     <div class="who">
-      <figure class="who-ph"><div class="ph"><img src="img/me.webp" width="600" height="800" alt="Bilal Yuldashov" loading="lazy"></div><figcaption><span><span data-lang="en">Graduation day, Turkestan, 2026</span><span data-lang="ru">Выпускной, Туркестан, 2026</span></span></figcaption></figure>
+
       <div>
         <h2 class="p-title" id="who-title"><span data-lang="en">Who I am</span><span data-lang="ru">Кто я</span></h2>
         <p class="big"><span data-lang="en">I study AI/ML Engineering at Qairu University and build the product around the model: a classifier for Central Asian dishes, safe winter routes for Astana, a game that teaches AI.</span><span data-lang="ru">Учусь на AI/ML Engineering в Qairu University и делаю продукт вокруг модели: классификатор блюд Центральной Азии, безопасные зимние маршруты для Астаны, игру, которая учит ИИ.</span></p>
@@ -520,6 +521,7 @@ html.lang-ru .trip [data-lang="en"],html:not(.lang-ru) .trip [data-lang="ru"]{di
           <a class="btn btn-line" href="https://t.me/haclker_777" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l6.3 2.1 2.2 6.4 3.3-4.1 5 3.8z"/><path d="m8.8 13.9 8.9-6.4"/></svg><span data-lang="en">Write on Telegram</span><span data-lang="ru">Написать в Telegram</span></a>
         </div>
       </div>
+      <figure class="who-ph"><div class="ph"><img src="img/ceremony.webp" width="1800" height="1200" alt="Bilal at the NIS Turkestan graduation ceremony, 2026" loading="lazy" decoding="async"></div><figcaption><span><span data-lang="en">Graduation day, NIS Turkestan, 2026</span><span data-lang="ru">Выпускной, НИШ Туркестан, 2026</span></span></figcaption></figure>
     </div>
     <nav class="pnav" data-aria-en="Sections" data-aria-ru="Разделы" aria-label="Sections"><a class="nx" href="#from"><small><span data-lang="en">Next</span><span data-lang="ru">Дальше</span></small><b><span data-lang="en">Where I'm from</span><span data-lang="ru">Откуда я</span></b></a></nav>
   </div>
